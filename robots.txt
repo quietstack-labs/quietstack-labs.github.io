@@ -2,16 +2,16 @@ User-agent: *
 Allow: /
 
 Sitemap: https://quietstack-labs.github.io/sitemap.xml
-Sitemap: https://quietstack-labs.github.io/Yearly goals, monthly budget, habit tracker — Excel/Google Sheets + printable PDF./sitemap.xml
-Sitemap: https://quietstack-labs.github.io/Christmas gift list, holiday budget and event planner./sitemap.xml
-Sitemap: https://quietstack-labs.github.io/Production-ready MCP server templates for AI agent automation./sitemap.xml
-Sitemap: https://quietstack-labs.github.io/MCP-powered support triage and quote generation starter./sitemap.xml
-Sitemap: https://quietstack-labs.github.io/Invoice templates plus USDC payment workflow for freelancers./sitemap.xml
-Sitemap: https://quietstack-labs.github.io/24 operating templates for one-person businesses./sitemap.xml
-Sitemap: https://quietstack-labs.github.io/Margin, break-even ROAS and ad-spend calculators./sitemap.xml
-Sitemap: https://quietstack-labs.github.io/ATS-friendly resume templates and job-description keyword scorer./sitemap.xml
-Sitemap: https://quietstack-labs.github.io/Prompt library and automation recipes for Claude, MCP and n8n./sitemap.xml
-Sitemap: https://quietstack-labs.github.io/CSV/JSON/Excel conversion toolkit./sitemap.xml
+Sitemap: https://quietstack-labs.github.io/planner-2027/sitemap.xml
+Sitemap: https://quietstack-labs.github.io/holiday-planner-2026/sitemap.xml
+Sitemap: https://quietstack-labs.github.io/mcp-automation-starter/sitemap.xml
+Sitemap: https://quietstack-labs.github.io/mcp-support-quote-starter/sitemap.xml
+Sitemap: https://quietstack-labs.github.io/invoice-usdc-kit/sitemap.xml
+Sitemap: https://quietstack-labs.github.io/solopreneur-os-vault/sitemap.xml
+Sitemap: https://quietstack-labs.github.io/ecommerce-margin-roas-kit/sitemap.xml
+Sitemap: https://quietstack-labs.github.io/ats-resume-builder-kit/sitemap.xml
+Sitemap: https://quietstack-labs.github.io/ai-ops-mcp-pack/sitemap.xml
+Sitemap: https://quietstack-labs.github.io/data-swiss-army/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/tax-organizer-2026/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/wedding-planner-2027/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/meal-planner-2027/sitemap.xml
