@@ -21,3 +21,4 @@ Sitemap: https://quietstack-labs.github.io/ai-roi-calculator-hub/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/crypto-yield-gas-hub/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/base-usdc-allowance-check/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/crypto-alpha-scanner/sitemap.xml
+Sitemap: https://quietstack-labs.github.io/secret-santa-kit-2026/sitemap.xml
