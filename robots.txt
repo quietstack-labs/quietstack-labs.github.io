@@ -18,13 +18,9 @@ Sitemap: https://quietstack-labs.github.io/meal-planner-2027/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/webhook-json-workbench/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/chrome-table-grabber/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/ai-roi-calculator-hub/sitemap.xml
-Sitemap: https://quietstack-labs.github.io/crypto-yield-gas-hub/sitemap.xml
-Sitemap: https://quietstack-labs.github.io/base-usdc-allowance-check/sitemap.xml
-Sitemap: https://quietstack-labs.github.io/crypto-alpha-scanner/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/secret-santa-kit-2026/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/holiday-tipping-2026/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/savings-challenge-2027/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/landlord-tracker-2027/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/calendar-2027/sitemap.xml
-Sitemap: https://quietstack-labs.github.io/tokenguard-scanner/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/fatecard-2027/sitemap.xml
