@@ -26,3 +26,4 @@ Sitemap: https://quietstack-labs.github.io/holiday-tipping-2026/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/savings-challenge-2027/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/landlord-tracker-2027/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/calendar-2027/sitemap.xml
+Sitemap: https://quietstack-labs.github.io/tokenguard-scanner/sitemap.xml
