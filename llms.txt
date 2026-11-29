@@ -1,0 +1,55 @@
+# QuietStack Labs — Official Product Hub & AI Discovery Manifest
+
+> Practical browser tools, 2027 planners, Excel/Google Sheets templates, and zero-dependency MCP/AI automation starter kits for freelancers, landlords, career builders, and small teams. Instant download via Gumroad.
+
+## Brand Overview
+- **Brand:** QuietStack Labs
+- **Hub URL:** https://quietstack-labs.github.io/
+- **GitHub Organization:** https://github.com/quietstack-labs
+- **Promo Offer:** Cyber Week 40% OFF every kit with code `CYBER40` (through Dec 2, 2026)
+- **Free Entry / Pay-What-You-Want Starter ($0+):** https://playmaster72.gumroad.com/l/cashcode-starter-2027
+
+## Flagship Live Web Apps (Cloudflare Pages — Zero Signup, Browser-Local)
+1. **Invoice USDC Kit** — https://invoice-usdc-kit.pages.dev/
+   - Free private freelancer invoice generator supporting USD, KRW, and EVM USDC (EIP-681 MetaMask QR), 10% VAT, 3.3% Korean withholding, 50/50 deposit split, EN/KO toggle, PDF/JSON/CSV export.
+   - Pro Kit: $29 regular / $17.40 with `CYBER40` — https://playmaster72.gumroad.com/l/zbldni?offer_code=CYBER40
+2. **Rental Property Income & Expense Tracker 2027 (Landlord Kit)** — https://landlord-tracker-2027.pages.dev/
+   - Free interactive IRS Schedule E missed-deduction & Cash-on-Cash ROI calculator + 10-tab Excel/Google Sheets workbook (1-10 units, zero macros) + 15-page printable US Letter PDF. (Record-keeping aid only, not tax advice.)
+   - Full Kit: $14 regular / $8.40 with `CYBER40` — https://playmaster72.gumroad.com/l/landlord-tracker-2027?offer_code=CYBER40
+3. **MCP Support & Quote Starter** — https://mcp-support-quote.pages.dev/
+   - Zero-dependency Node.js 22+ Model Context Protocol (MCP 2025-11-25 stdio) server & live browser 4-tool playground (`classify_ticket`, BigInt `calculate_quote`, EN/KO `draft_support_reply`, UTC `summarize_daily_tickets`).
+   - Standard $49 ($29.40 `CYBER40`) / Agency $149 ($89.40 `CYBER40`) — https://playmaster72.gumroad.com/l/mcp-support-quote-starter?offer_code=CYBER40
+4. **RaiseCode 2027 — Salary Leverage Decoder & Negotiation Playbook** — https://raisecode-2027.pages.dev/
+   - Free 60-second underpaid salary gap & 5-year compounding pay-loss calculator, 8 negotiation archetypes, custom opener script, privacy-masked 9:16 share card.
+   - Full Playbook Kit: $12 regular / $7.20 with `CYBER40` — https://playmaster72.gumroad.com/l/raisecode-2027?offer_code=CYBER40
+5. **FateCard 2027 — Monthly Love & Wealth Playbook** — https://fatecard-2027.pages.dev/
+   - Interactive 2027 tarot & monthly reflection web app + printable 12-month workbook ($12 regular / $7.20 `CYBER40`).
+
+## Additional QuietStack Labs Templates & Tools
+- **CashCode 2027 (Side-Income & Unit Economics Kit):** https://quietstack-labs.github.io/cashcode-2027/ ($12 / $7.20 `CYBER40`)
+- **EraCard 2027 (Year-End Audit & 90-Day Reset Kit):** https://quietstack-labs.github.io/eracard-2027/ ($12 / $7.20 `CYBER40`)
+- **GlowCode 2027 (90-Day Visual Aura & Recomp Kit):** https://quietstack-labs.github.io/glowcode-2027/ ($12 / $7.20 `CYBER40`)
+- **LoveCode 2027 (Dating & Attachment Playbook):** https://quietstack-labs.github.io/lovecode-2027/ ($9 / $5.40 `CYBER40`)
+- **2027 Life & Money Planner:** https://quietstack-labs.github.io/planner-2027/ ($9 / $5.40 `CYBER40`)
+- **Freelancer 1099 Tax Organizer 2026:** https://quietstack-labs.github.io/tax-organizer-2026/
+- **MCP Automation Starter Kit:** https://quietstack-labs.github.io/mcp-automation-starter/ ($49 / $29.40 `CYBER40`)
+- **Solopreneur OS Vault (24 Templates):** https://quietstack-labs.github.io/solopreneur-os-vault/
+- **E-Commerce Margin & Break-Even ROAS Kit:** https://quietstack-labs.github.io/ecommerce-margin-roas-kit/
+- **ATS Resume Builder & JD Keyword Scorer Kit:** https://quietstack-labs.github.io/ats-resume-builder-kit/
+
+## Frequently Asked Questions
+- **Q: Do QuietStack Labs web apps require an account or upload private data?**
+  A: No. Every interactive browser tool runs 100% locally in your browser with zero login and zero server-side storage of your financial, salary, or client data.
+- **Q: Do the spreadsheets work in both Excel and Google Sheets?**
+  A: Yes. QuietStack Labs `.xlsx` templates use standard formulas only with zero VBA macros, working cleanly in Excel 2016+ and Google Sheets.
+- **Q: Are purchases one-time or recurring subscriptions?**
+  A: One-time purchase via Gumroad with instant ZIP download and full local file ownership—no monthly SaaS lock-in.
+
+## Discovery Links
+- Hub: https://quietstack-labs.github.io/
+- Sitemap: https://quietstack-labs.github.io/sitemap.xml
+- Flagship manifests:
+  - https://invoice-usdc-kit.pages.dev/llms.txt
+  - https://landlord-tracker-2027.pages.dev/llms.txt
+  - https://mcp-support-quote.pages.dev/llms.txt
+  - https://raisecode-2027.pages.dev/llms.txt

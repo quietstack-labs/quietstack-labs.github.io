@@ -1,3 +1,25 @@
+# AI Search & LLM Crawlers Explicitly Allowed (GEO/AEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 User-agent: *
 Allow: /
 
@@ -29,3 +51,4 @@ Sitemap: https://quietstack-labs.github.io/raisecode-2027/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/glowcode-2027/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/cashcode-2027/sitemap.xml
 Sitemap: https://quietstack-labs.github.io/eracard-2027/sitemap.xml
+# LLMs manifest: https://quietstack-labs.github.io/llms.txt
