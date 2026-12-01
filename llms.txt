@@ -1,41 +1,30 @@
-# QuietStack Labs — Official Product Hub & AI Discovery Manifest
+# QuietStack Labs
 
-> Practical browser tools, 2027 planners, Excel/Google Sheets templates, and zero-dependency MCP/AI automation starter kits for freelancers, landlords, career builders, and small teams. Instant download via Gumroad.
+> Free browser tools and a few focused paid kits for small businesses and creators.
 
-## Brand Overview
-- **Brand:** QuietStack Labs
-- **Hub URL:** https://quietstack-labs.github.io/
-- **GitHub Organization:** https://github.com/quietstack-labs
-- **Promo Offer:** Cyber Week 40% OFF every kit with code `CYBER40` (through Dec 2, 2026)
-- **Free Entry / Pay-What-You-Want Starter ($0+):** https://quietstacklabs.gumroad.com/l/cashcode-starter-2027
+- Hub: https://quietstack-labs.github.io/
+- GitHub: https://github.com/quietstack-labs
 
-## Flagship Live Web Apps (Cloudflare Pages — Zero Signup, Browser-Local)
-1. **Invoice USDC Kit** — https://invoice-usdc-kit.pages.dev/
-   - Free private freelancer invoice generator supporting USD, KRW, and EVM USDC (EIP-681 MetaMask QR), 10% VAT, 3.3% Korean withholding, 50/50 deposit split, EN/KO toggle, PDF/JSON/CSV export.
-   - Pro Kit: $29 regular / $17.40 with `CYBER40` — https://quietstacklabs.gumroad.com/l/zbldni?offer_code=CYBER40
-2. **Rental Property Income & Expense Tracker 2027 (Landlord Kit)** — https://landlord-tracker-2027.pages.dev/
-   - Free interactive IRS Schedule E missed-deduction & Cash-on-Cash ROI calculator + 10-tab Excel/Google Sheets workbook (1-10 units, zero macros) + 15-page printable US Letter PDF. (Record-keeping aid only, not tax advice.)
-   - Full Kit: $14 regular / $8.40 with `CYBER40` — https://quietstacklabs.gumroad.com/l/landlord-tracker-2027?offer_code=CYBER40
-3. **MCP Support & Quote Starter** — https://mcp-support-quote.pages.dev/
-   - Zero-dependency Node.js 22+ Model Context Protocol (MCP 2025-11-25 stdio) server & live browser 4-tool playground (`classify_ticket`, BigInt `calculate_quote`, EN/KO `draft_support_reply`, UTC `summarize_daily_tickets`).
-   - Standard $49 ($29.40 `CYBER40`) / Agency $149 ($89.40 `CYBER40`) — https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter?offer_code=CYBER40
-4. **RaiseCode 2027 — Salary Leverage Decoder & Negotiation Playbook** — https://raisecode-2027.pages.dev/
-   - Free 60-second underpaid salary gap & 5-year compounding pay-loss calculator, 8 negotiation archetypes, custom opener script, privacy-masked 9:16 share card.
-   - Full Playbook Kit: $12 regular / $7.20 with `CYBER40` — https://quietstacklabs.gumroad.com/l/raisecode-2027?offer_code=CYBER40
-5. **FateCard 2027 — Monthly Love & Wealth Playbook** — https://fatecard-2027.pages.dev/
-   - Interactive 2027 tarot & monthly reflection web app + printable 12-month workbook ($12 regular / $7.20 `CYBER40`).
+## Paid tools and kits
+- **TT Bulk Audit 2026 (Code TT qualified overtime)** ($29): Employer CSV tool for W-2 Box 12 code TT qualified overtime. Buy: https://quietstacklabs.gumroad.com/l/tt-bulk-audit | Free calculator: https://tt-overtime-calculator.pages.dev/
+- **UK Holiday Pay Pro (irregular hours)** ($19): Multi-worker CSV and audit workbook for irregular-hours holiday pay. Buy: https://quietstacklabs.gumroad.com/l/holiday-pay-pro | Free calculator: https://irregular-hours-holiday-pay.pages.dev/
+- **AI Agent Company Kit** ($29): Roles, loops and kill rules for running a small team of AI agents (AI-agent-made, labelled as such). Buy: https://quietstacklabs.gumroad.com/l/agent-company-kit
+- **Lanternfield Framer Template** ($29): Framer website template for RV parks and glamping sites. Buy: https://quietstacklabs.gumroad.com/l/lanternfield-framer | Live preview: https://gray-feedback-992807.framer.app/
+- **Mossdial Supporter Pack** (Pay what you want): Printable gardens and wallpapers from the Mossdial puzzle game. Buy: https://quietstacklabs.gumroad.com/l/mossdial | Play the free puzzle: https://mossdial-game.pages.dev/
+- **Rental Property Income & Expense Tracker 2027** ($14): Excel / Google Sheets workbook and printable PDF for landlords with 1-10 units. Buy: https://quietstacklabs.gumroad.com/l/landlord-tracker-2027 | Free ROI calculator: https://landlord-tracker-2027.pages.dev/
+- **MCP Support & Quote Starter Kit** ($49): Ticket triage, quotes and reply drafts over MCP (Node.js). Buy: https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter | Live playground: https://mcp-support-quote.pages.dev/
 
-## Additional QuietStack Labs Templates & Tools
-- **CashCode 2027 (Side-Income & Unit Economics Kit):** https://quietstack-labs.github.io/cashcode-2027/ ($12 / $7.20 `CYBER40`)
-- **EraCard 2027 (Year-End Audit & 90-Day Reset Kit):** https://quietstack-labs.github.io/eracard-2027/ ($12 / $7.20 `CYBER40`)
-- **GlowCode 2027 (90-Day Visual Aura & Recomp Kit):** https://quietstack-labs.github.io/glowcode-2027/ ($12 / $7.20 `CYBER40`)
-- **LoveCode 2027 (Dating & Attachment Playbook):** https://quietstack-labs.github.io/lovecode-2027/ ($9 / $5.40 `CYBER40`)
-- **2027 Life & Money Planner:** https://quietstack-labs.github.io/planner-2027/ ($9 / $5.40 `CYBER40`)
-- **Freelancer 1099 Tax Organizer 2026:** https://quietstack-labs.github.io/tax-organizer-2026/
-- **MCP Automation Starter Kit:** https://quietstack-labs.github.io/mcp-automation-starter/ ($49 / $29.40 `CYBER40`)
-- **Solopreneur OS Vault (24 Templates):** https://quietstack-labs.github.io/solopreneur-os-vault/
-- **E-Commerce Margin & Break-Even ROAS Kit:** https://quietstack-labs.github.io/ecommerce-margin-roas-kit/
-- **ATS Resume Builder & JD Keyword Scorer Kit:** https://quietstack-labs.github.io/ats-resume-builder-kit/
+## Free tools
+- https://tt-overtime-calculator.pages.dev/
+- https://irregular-hours-holiday-pay.pages.dev/
+- https://invoice-usdc-kit.pages.dev/
+- https://tax-organizer-2026.pages.dev/
+- https://margin-roas-kit.pages.dev/
+- https://raisecode-2027.pages.dev/
+- https://fatecard-2027.pages.dev/
+- https://quietstack-labs.github.io/calendar-2027/
+- https://quietstack-labs.github.io/cashcode-2027/
+- https://mossdial-game.pages.dev/
 
 ## Frequently Asked Questions
 - **Q: Do QuietStack Labs web apps require an account or upload private data?**
