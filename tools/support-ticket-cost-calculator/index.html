@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support Ticket Cost Calculator: Cost per Ticket, Staffing and Triage Savings</title>
+<meta name="description" content="Free calculator for customer support cost per ticket, the number of agents you need at a given handle time and occupancy, and how much automated triage and reply drafts could save. Runs in your browser.">
+<link rel="canonical" href="https://quietstack-labs.github.io/tools/support-ticket-cost-calculator/">
+<meta property="og:title" content="Support Ticket Cost Calculator"><meta property="og:url" content="https://quietstack-labs.github.io/tools/support-ticket-cost-calculator/"><meta property="og:type" content="website"><meta property="og:description" content="Cost per ticket, agents needed, and what automated triage saves."><meta property="og:image" content="https://quietstack-labs.github.io/social.png">
+<style>:root{--bg:#fafaf9;--fg:#1c1917;--mut:#57534e;--ac:#0f766e;--card:#fff;--bd:#e7e5e4;--hi:#f0fdfa}@media(prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--mut:#a8a29e;--ac:#5eead4;--card:#292524;--bd:#44403c;--hi:#134e4a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}main{max-width:820px;margin:auto;padding:24px 16px 48px}a{color:var(--ac)}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0}.lead{color:var(--mut);font-size:1.05rem}.crumb{font-size:.85rem;color:var(--mut)}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:18px 0}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}label{display:flex;flex-direction:column;font-size:.88rem;color:var(--mut);gap:4px}
+input{font:inherit;padding:8px 10px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--fg);width:100%}
+fieldset{border:1px solid var(--bd);border-radius:10px;padding:10px 12px;margin:12px 0}legend{font-weight:600;font-size:.92rem;padding:0 4px}
+.out{background:var(--hi);border-radius:10px;padding:12px 14px;margin-top:14px}.out table{width:100%;border-collapse:collapse}.out td{padding:4px 0;border-bottom:1px solid var(--bd)}.out td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.big{font-size:1.3rem}.note{font-size:.85rem;color:var(--mut)}
+.cta{border:1.5px solid var(--ac)}.btn{display:inline-block;background:var(--ac);color:#fff;padding:10px 16px;border-radius:9px;font-weight:700;text-decoration:none}@media(prefers-color-scheme:dark){.btn{color:#042f2e}}
+</style>
+<script defer src="/buy-filter.js"></script>
+<script defer src="https://analytics.ratingplay.cc/script.js" data-website-id="f09cc432-5fee-4ad2-9967-1f3184823564" data-domains="quietstack-labs.github.io" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true" data-before-send="buyIntentFilter"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Support Ticket Cost Calculator","applicationCategory":"BusinessApplication","operatingSystem":"Any (browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://quietstack-labs.github.io/tools/support-ticket-cost-calculator/","publisher":{"@type":"Organization","name":"QuietStack Labs"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do you calculate cost per support ticket?","acceptedAnswer":{"@type":"Answer","text":"Take the total monthly cost of the people answering tickets (hours worked times loaded hourly cost) plus support tools, and divide by the tickets handled that month."}},{"@type":"Question","name":"How many support agents do I need?","acceptedAnswer":{"@type":"Answer","text":"Workload hours are tickets times average handle time. Divide by the productive hours one agent gives per month, which is their paid hours times occupancy (the share of time actually spent on tickets, often 70-85%)."}},{"@type":"Question","name":"What does automated triage save?","acceptedAnswer":{"@type":"Answer","text":"Triage and reply drafts cut minutes per ticket rather than whole tickets. Multiply the minutes saved by the tickets it applies to, then by the loaded hourly cost."}}]}]}</script>
+</head><body><main>
+<p class="crumb"><a href="/">QuietStack Labs</a> · Free tools</p>
+<h1>Support ticket cost calculator</h1>
+<p class="lead">Enter your monthly ticket volume, average handle time and what an hour of support costs you. You get the cost per ticket, how many agents the workload needs, and what automated triage and reply drafts could save. Everything stays in your browser.</p>
+
+<section class="box" id="calc">
+<div class="f">
+<label>Tickets per month<input id="tk" type="number" min="0" step="10" value="1200"></label>
+<label>Average handle time (minutes)<input id="aht" type="number" min="0" step="0.5" value="9"></label>
+<label>Loaded hourly cost per agent ($)<input id="hr" type="number" min="0" step="1" value="28"></label>
+<label>Paid hours per agent per month<input id="ph" type="number" min="1" step="1" value="160"></label>
+<label>Occupancy (% of time on tickets)<input id="occ" type="number" min="1" max="100" step="1" value="75"></label>
+<label>Support tools ($ / month)<input id="tool" type="number" min="0" step="1" value="150"></label>
+</div>
+<fieldset><legend>Automated triage and reply drafts</legend>
+<div class="f">
+<label>Share of tickets it applies to (%)<input id="share" type="number" min="0" max="100" step="1" value="60"></label>
+<label>Minutes saved per applicable ticket<input id="save" type="number" min="0" step="0.5" value="3"></label>
+</div></fieldset>
+<div class="out" id="out" aria-live="polite"></div>
+<p class="note">Example values are made up. Agents needed are rounded up to whole people; break and coverage rules for live chat or phone queues (Erlang C) are not modelled.</p>
+</section>
+
+<section class="box cta" id="pro">
+<h2 style="margin-top:0">Automate the triage part yourself</h2>
+<p>The <strong>MCP Support &amp; Quote Starter Kit</strong> is a zero-dependency Node.js MCP server that triages tickets by urgency and topic, calculates quotes, and drafts English and Korean replies for an AI assistant to review. Source code, tests and a live playground.</p>
+<p><a class="btn buy" href="https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter" data-umami-event="gumroad-click" data-umami-event-source="tool-support-cost" data-umami-event-product="mcp-support-quote-starter">Get the starter kit ($49)</a> &nbsp; <a href="https://mcp-support-quote.pages.dev/" data-umami-event="related-click" data-umami-event-target="mcp-playground">Try the live playground</a></p>
+</section>
+
+<section class="box">
+<h2 style="margin-top:0">Worked example</h2>
+<p>A made-up online store gets 1,200 tickets a month at 9 minutes each, and an hour of support costs $28 including taxes and benefits.</p>
+<ul>
+<li>Workload: 1,200 × 9 / 60 = <strong>180 hours</strong> a month</li>
+<li>One agent gives 160 paid hours × 75% occupancy = 120 ticket hours, so the workload needs 1.5 agents: <strong>2 people</strong></li>
+<li>Cost: 2 × 160 h × $28 = $8,960 + $150 tools = $9,110, or <strong>$7.59 per ticket</strong></li>
+<li>Triage on 60% of tickets saving 3 minutes each: 720 × 3 / 60 = 36 hours = <strong>$1,008 a month</strong> of agent time</li>
+</ul>
+</section>
+
+<section class="box">
+<h2 style="margin-top:0">Reading the result</h2>
+<ul>
+<li>Cost per ticket uses whole people, so idle capacity shows up as a higher cost. Compare it with the workload-only cost to see how much slack you pay for.</li>
+<li>Saved minutes turn into money only if they free up a person or absorb growth; otherwise they buy faster replies.</li>
+<li>Handle time is the biggest lever: one minute less on 1,200 tickets is 20 hours a month.</li>
+</ul>
+</section>
+
+<p class="note"><a href="/">← All QuietStack Labs tools</a> · <a href="https://github.com/quietstack-labs/quietstack-labs.github.io/issues" data-umami-event="feedback-click">Report a problem</a></p>
+</main>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var n=function(id){var v=parseFloat($(id).value);return isFinite(v)&&v>0?v:0};
+var usd=function(x){return '$'+x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})};
+var used=false;
+function run(ev){
+ var tk=n('tk'),aht=n('aht'),hr=n('hr'),ph=n('ph')||160,occ=Math.min(n('occ'),100)/100,tool=n('tool'),share=Math.min(n('share'),100)/100,save=n('save');
+ var out=$('out');
+ if(!tk||!aht||!occ){out.textContent='Enter tickets, handle time and occupancy.';return}
+ var work=tk*aht/60,fte=work/(ph*occ),people=Math.ceil(fte-1e-9);
+ var cost=people*ph*hr+tool,per=cost/tk,workCost=work*hr+tool;
+ var savedH=tk*share*save/60,savedUsd=savedH*hr,afterFte=Math.max(0,work-savedH)/(ph*occ);
+ out.innerHTML='<table><tr><td>Workload</td><td>'+work.toFixed(1)+' hours / month</td></tr>'+
+ '<tr><td>Agents needed ('+fte.toFixed(2)+' full-time)</td><td>'+people+'</td></tr>'+
+ '<tr><td>Monthly support cost</td><td>'+usd(cost)+'</td></tr>'+
+ '<tr><td><strong>Cost per ticket</strong></td><td class="big">'+usd(per)+'</td></tr>'+
+ '<tr><td>Cost per ticket on workload only</td><td>'+usd(workCost/tk)+'</td></tr>'+
+ '<tr><td>Hours saved by triage</td><td>'+savedH.toFixed(1)+' h = '+usd(savedUsd)+' / month</td></tr>'+
+ '<tr><td>Agents needed after triage</td><td>'+afterFte.toFixed(2)+' full-time</td></tr></table>';
+ if(ev&&!used&&window.umami){used=true;try{umami.track('tool-use',{tool:'support-cost'})}catch(e){}}
+}
+$('calc').addEventListener('input',function(){run(1)});
+run();
+})();
+</script>
+</body></html>

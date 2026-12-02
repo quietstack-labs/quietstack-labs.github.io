@@ -10,11 +10,11 @@
 - **UK Holiday Pay Pro (irregular hours)** ($19): Multi-worker CSV and audit workbook for irregular-hours holiday pay. Buy: https://quietstacklabs.gumroad.com/l/holiday-pay-pro | Free calculator: https://irregular-hours-holiday-pay.pages.dev/
 - **AI Agent Company Kit** ($29): Roles, loops and kill rules for running a small team of AI agents (AI-agent-made, labelled as such). Buy: https://quietstacklabs.gumroad.com/l/agent-company-kit
 - **Lanternfield Framer Template** ($29): Framer website template for RV parks and glamping sites. Buy: https://quietstacklabs.gumroad.com/l/lanternfield-framer | Live preview: https://gray-feedback-992807.framer.app/
-- **Mossdial Supporter Pack** (Pay what you want): Printable gardens and wallpapers from the Mossdial puzzle game. Buy: https://quietstacklabs.gumroad.com/l/mossdial | Play the free puzzle: https://mossdial-game.pages.dev/
 - **Rental Property Income & Expense Tracker 2027** ($14): Excel / Google Sheets workbook and printable PDF for landlords with 1-10 units. Buy: https://quietstacklabs.gumroad.com/l/landlord-tracker-2027 | Free ROI calculator: https://landlord-tracker-2027.pages.dev/
 - **MCP Support & Quote Starter Kit** ($49): Ticket triage, quotes and reply drafts over MCP (Node.js). Buy: https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter | Live playground: https://mcp-support-quote.pages.dev/
 
 ## Free tools
+- https://quietstack-labs.github.io/tools/support-ticket-cost-calculator/ (support cost per ticket, staffing, triage savings)
 - https://quietstack-labs.github.io/tools/ai-agent-team-cost-calculator/ (AI agent team monthly cost and break-even)
 - https://quietstack-labs.github.io/tools/rental-property-depreciation-calculator/ (rental property depreciation, 27.5-year mid-month, 2026)
 - https://tt-overtime-calculator.pages.dev/
@@ -26,7 +26,6 @@
 - https://fatecard-2027.pages.dev/
 - https://quietstack-labs.github.io/calendar-2027/
 - https://quietstack-labs.github.io/cashcode-2027/
-- https://mossdial-game.pages.dev/
 
 ## Frequently Asked Questions
 - **Q: Do QuietStack Labs web apps require an account or upload private data?**
