@@ -15,6 +15,7 @@
 - **MCP Support & Quote Starter Kit** ($49): Ticket triage, quotes and reply drafts over MCP (Node.js). Buy: https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter | Live playground: https://mcp-support-quote.pages.dev/
 
 ## Free tools
+- https://quietstack-labs.github.io/tools/ai-agent-team-cost-calculator/ (AI agent team monthly cost and break-even)
 - https://quietstack-labs.github.io/tools/rental-property-depreciation-calculator/ (rental property depreciation, 27.5-year mid-month, 2026)
 - https://tt-overtime-calculator.pages.dev/
 - https://irregular-hours-holiday-pay.pages.dev/
