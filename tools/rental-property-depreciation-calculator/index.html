@@ -1,0 +1,128 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rental Property Depreciation Calculator 2026 (27.5-Year, Mid-Month) + Schedule E Estimate</title>
+<meta name="description" content="Free rental property depreciation calculator for the 2026 tax year: 27.5-year straight-line with the IRS mid-month convention, land value excluded, plus a quick Schedule E net income estimate. Runs in your browser.">
+<link rel="canonical" href="https://quietstack-labs.github.io/tools/rental-property-depreciation-calculator/">
+<meta property="og:title" content="Rental Property Depreciation Calculator 2026 (27.5-year, mid-month)"><meta property="og:url" content="https://quietstack-labs.github.io/tools/rental-property-depreciation-calculator/"><meta property="og:type" content="website"><meta property="og:description" content="Work out this year's depreciation and a Schedule E net figure before December 31."><meta property="og:image" content="https://quietstack-labs.github.io/social.png">
+<style>:root{--bg:#fafaf9;--fg:#1c1917;--mut:#57534e;--ac:#0f766e;--card:#fff;--bd:#e7e5e4;--hi:#f0fdfa}@media(prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--mut:#a8a29e;--ac:#5eead4;--card:#292524;--bd:#44403c;--hi:#134e4a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}main{max-width:820px;margin:auto;padding:24px 16px 48px}a{color:var(--ac)}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0}.lead{color:var(--mut);font-size:1.05rem}.crumb{font-size:.85rem;color:var(--mut)}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:18px 0}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}label{display:flex;flex-direction:column;font-size:.88rem;color:var(--mut);gap:4px}
+input,select{font:inherit;padding:8px 10px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--fg);width:100%}
+fieldset{border:1px solid var(--bd);border-radius:10px;padding:10px 12px;margin:12px 0}legend{font-weight:600;font-size:.92rem;padding:0 4px}
+.out{background:var(--hi);border-radius:10px;padding:12px 14px;margin-top:14px}.out table{width:100%;border-collapse:collapse}.out td{padding:4px 0;border-bottom:1px solid var(--bd)}.out td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.big{font-size:1.3rem}.note{font-size:.85rem;color:var(--mut)}
+.cta{border:1.5px solid var(--ac)}.btn{display:inline-block;background:var(--ac);color:#fff;padding:10px 16px;border-radius:9px;font-weight:700;text-decoration:none}@media(prefers-color-scheme:dark){.btn{color:#042f2e}}
+table.t{border-collapse:collapse;width:100%;font-size:.92rem}table.t th,table.t td{border:1px solid var(--bd);padding:5px 8px;text-align:right}table.t th:first-child,table.t td:first-child{text-align:left}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;background:#ccfbf1;color:#115e59}
+</style>
+<script defer src="/buy-filter.js"></script>
+<script defer src="https://analytics.ratingplay.cc/script.js" data-website-id="f09cc432-5fee-4ad2-9967-1f3184823564" data-domains="quietstack-labs.github.io" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true" data-before-send="buyIntentFilter"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Rental Property Depreciation Calculator 2026","applicationCategory":"FinanceApplication","operatingSystem":"Any (browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://quietstack-labs.github.io/tools/rental-property-depreciation-calculator/","publisher":{"@type":"Organization","name":"QuietStack Labs"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is residential rental property depreciated?","acceptedAnswer":{"@type":"Answer","text":"Residential rental buildings placed in service after 1986 are depreciated under GDS straight-line over 27.5 years with the mid-month convention. Land is never depreciated, so only the building part of the cost basis counts."}},{"@type":"Question","name":"What is the first-year depreciation if I bought in July?","acceptedAnswer":{"@type":"Answer","text":"With the mid-month convention a building placed in service in July is treated as in service from the middle of July, so you get 5.5 of 12 months: 5.5 / 12 / 27.5 = 1.667% of the depreciable basis."}},{"@type":"Question","name":"What is the full-year rate after the first year?","acceptedAnswer":{"@type":"Answer","text":"1 / 27.5 = 3.636% of the depreciable basis per full year, until the basis is used up in year 28 or 29."}},{"@type":"Question","name":"Is this tax advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is an estimate for planning and record keeping. It does not apply passive activity loss limits, improvements with other recovery periods, or a sale during the year. Check with IRS Publication 527 or a tax professional."}}]}]}</script>
+</head><body><main>
+<p class="crumb"><a href="/">QuietStack Labs</a> · Free tools · <span class="tag">For 2026 year-end</span></p>
+<h1>Rental property depreciation calculator (2026 tax year)</h1>
+<p class="lead">Enter what you paid for a rental, the land value and the month it was ready to rent. You get this year's depreciation using the IRS 27.5-year straight-line, mid-month rule, and a quick Schedule E net figure. Everything stays in your browser.</p>
+
+<section class="box" id="calc">
+<div class="f">
+<label>Purchase price + closing costs ($)<input id="cost" type="number" min="0" step="100" value="320000" inputmode="decimal"></label>
+<label>Land value ($, not depreciable)<input id="land" type="number" min="0" step="100" value="64000" inputmode="decimal"></label>
+<label>Improvements before renting ($)<input id="imp" type="number" min="0" step="100" value="0" inputmode="decimal"></label>
+<label>Placed in service: month<select id="pm"></select></label>
+<label>Placed in service: year<input id="py" type="number" min="1987" max="2026" value="2024"></label>
+<label>Tax year<input id="ty" type="number" min="1987" max="2060" value="2026"></label>
+</div>
+<fieldset><legend>Optional: this year's rent and expenses (Schedule E)</legend>
+<div class="f">
+<label>Rents received ($)<input class="e" id="rent" type="number" min="0" step="10" value="26400"></label>
+<label>Mortgage interest ($)<input class="e x" type="number" min="0" step="10" value="9800"></label>
+<label>Property taxes ($)<input class="e x" type="number" min="0" step="10" value="3900"></label>
+<label>Insurance ($)<input class="e x" type="number" min="0" step="10" value="1450"></label>
+<label>Repairs + maintenance ($)<input class="e x" type="number" min="0" step="10" value="1800"></label>
+<label>Management, HOA, utilities, other ($)<input class="e x" type="number" min="0" step="10" value="1200"></label>
+</div></fieldset>
+<div class="out" id="out" aria-live="polite"></div>
+<p class="note">Example values are made up. Estimate only, not tax advice: passive loss limits, other recovery periods (appliances, land improvements) and sales are not handled.</p>
+</section>
+
+<section class="box cta" id="pro">
+<h2 style="margin-top:0">Keep 2027 clean from January 1</h2>
+<p>The <strong>Rental Property Income &amp; Expense Tracker 2027</strong> is an Excel / Google Sheets workbook for 1-10 units: monthly rent roll, Schedule E expense categories, mileage, and a year-end summary that lines up with this calculator. Printable PDF included.</p>
+<p><a class="btn buy" href="https://quietstacklabs.gumroad.com/l/landlord-tracker-2027" data-umami-event="gumroad-click" data-umami-event-source="tool-rental-depreciation" data-umami-event-product="landlord-tracker-2027">Get the tracker ($14)</a> &nbsp; <a href="https://landlord-tracker-2027.pages.dev/" data-umami-event="related-click" data-umami-event-target="landlord-roi">Free rental ROI calculator</a></p>
+</section>
+
+<section class="box">
+<h2 style="margin-top:0">First-year rate by month (mid-month convention)</h2>
+<p>Share of the depreciable basis you can deduct in the year the rental is placed in service. Every full year after that is 3.636%.</p>
+<table class="t" id="rates"><thead><tr><th>Month placed in service</th><th>First-year %</th><th>On $256,000 basis</th></tr></thead><tbody></tbody></table>
+</section>
+
+<section class="box">
+<h2 style="margin-top:0">Worked example</h2>
+<p>A made-up landlord buys a condo for $320,000 including closing costs. The county assessment splits it 20% land, so land is $64,000 and the depreciable basis is <strong>$256,000</strong>. It is ready to rent in July 2024.</p>
+<ul>
+<li>2024 (first year, July): 5.5 / 12 / 27.5 × $256,000 = <strong>$4,267</strong></li>
+<li>2025 and 2026 (full years): $256,000 / 27.5 = <strong>$9,309</strong> each</li>
+<li>2026 Schedule E: $26,400 rent − $18,150 expenses − $9,309 depreciation = <strong>−$1,059</strong> (a loss; whether you can use it now depends on the passive activity rules)</li>
+</ul>
+</section>
+
+<section class="box">
+<h2 style="margin-top:0">Before December 31</h2>
+<ul>
+<li>Pull the land / building split from your property tax assessment or closing appraisal and keep it with your records.</li>
+<li>Add improvements made before the rental was ready to the basis; later improvements start their own 27.5-year schedule.</li>
+<li>Repairs paid by December 31 count for 2026; prepaying next year's insurance usually does not.</li>
+<li>Freelancing on the side too? The free <a href="https://tax-organizer-2026.pages.dev/" data-umami-event="related-click" data-umami-event-target="tax-organizer">1099 tax organizer and Schedule C estimator</a> covers that part.</li>
+</ul>
+</section>
+
+<section class="box">
+<h2 style="margin-top:0">FAQ</h2>
+<p><strong>Why does land not count?</strong> Land does not wear out, so the IRS does not allow depreciation on it. Only the building (and improvements) are depreciated.</p>
+<p><strong>What if I rented it out after living in it?</strong> The basis is the lower of your adjusted basis or the fair market value on the date you converted it to a rental (IRS Pub. 527). Enter that figure as the price and the conversion month as the in-service date.</p>
+<p><strong>What happens in year 28?</strong> The calculator caps the deduction so the total never exceeds the basis; the last part falls in year 28 or 29.</p>
+<p><strong>Sources:</strong> <a href="https://www.irs.gov/publications/p527" rel="noopener">IRS Publication 527 (Residential Rental Property)</a>, <a href="https://www.irs.gov/publications/p946" rel="noopener">IRS Publication 946 (How To Depreciate Property)</a>, Table A-6. Last checked 2026-12-03.</p>
+</section>
+
+<p class="note"><a href="/">← All QuietStack Labs tools</a> · <a href="https://github.com/quietstack-labs/quietstack-labs.github.io/issues" data-umami-event="feedback-click">Report a problem</a></p>
+</main>
+<script>
+(function(){
+var M=['January','February','March','April','May','June','July','August','September','October','November','December'];
+var $=function(id){return document.getElementById(id)};
+var pm=$('pm');M.forEach(function(m,i){var o=document.createElement('option');o.value=i+1;o.textContent=m;if(i===6)o.selected=true;pm.appendChild(o)});
+var usd=function(n){return (n<0?'−$':'$')+Math.round(Math.abs(n)).toLocaleString('en-US')};
+var num=function(el){var v=parseFloat(el.value);return isFinite(v)&&v>0?v:0};
+function firstYearRate(m){return (12-m+0.5)/12/27.5}
+function schedule(basis,m,py,ty){ // depreciation for tax year ty, and accumulated through ty
+  var acc=0,cur=0;
+  for(var y=py;y<=ty;y++){var d=y===py?basis*firstYearRate(m):basis/27.5;d=Math.min(d,basis-acc);if(d<0)d=0;acc+=d;if(y===ty)cur=d}
+  return {cur:cur,acc:acc};
+}
+var tb=document.querySelector('#rates tbody');
+M.forEach(function(name,i){var r=firstYearRate(i+1);var tr=document.createElement('tr');tr.innerHTML='<td>'+name+'</td><td>'+(r*100).toFixed(3)+'%</td><td>'+usd(256000*r)+'</td>';tb.appendChild(tr)});
+var used=false;
+function run(ev){
+  var basis=Math.max(0,num($('cost'))+num($('imp'))-num($('land')));
+  var m=+pm.value,py=parseInt($('py').value,10),ty=parseInt($('ty').value,10);
+  var out=$('out');
+  if(!basis||!py||!ty){out.innerHTML='Enter a price above the land value.';return}
+  if(ty<py){out.innerHTML='The tax year is before the in-service year: no depreciation yet.';return}
+  var s=schedule(basis,m,py,ty);
+  var rent=num($('rent')),exp=0;document.querySelectorAll('.x').forEach(function(e){exp+=num(e)});
+  var net=rent-exp-s.cur;
+  out.innerHTML='<table><tr><td>Depreciable basis (building + improvements)</td><td>'+usd(basis)+'</td></tr>'+
+   '<tr><td>'+ty+' depreciation'+(ty===py?' (first year, '+(firstYearRate(m)*100).toFixed(3)+'%)':' (3.636%)')+'</td><td class="big">'+usd(s.cur)+'</td></tr>'+
+   '<tr><td>Accumulated through '+ty+'</td><td>'+usd(s.acc)+'</td></tr>'+
+   '<tr><td>Remaining basis after '+ty+'</td><td>'+usd(basis-s.acc)+'</td></tr>'+
+   (rent||exp?'<tr><td>Schedule E estimate: rent − expenses − depreciation</td><td>'+usd(net)+'</td></tr>':'')+'</table>'+
+   (net<0&&(rent||exp)?'<p class="note">A net loss may be limited by the passive activity rules (Form 8582).</p>':'');
+  if(ev&&!used&&window.umami){used=true;try{umami.track('tool-use',{tool:'rental-depreciation'})}catch(e){}}
+}
+document.querySelectorAll('#calc input,#calc select').forEach(function(el){el.addEventListener('input',run)});
+run();
+})();
+</script>
+</body></html>
