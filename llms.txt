@@ -43,3 +43,4 @@
   - https://landlord-tracker-2027.pages.dev/llms.txt
   - https://mcp-support-quote.pages.dev/llms.txt
   - https://raisecode-2027.pages.dev/llms.txt
+- https://creator-payout-atlas.pages.dev/ (minimum payout, payout methods and tax forms for 48 creator marketplaces, sourced)
