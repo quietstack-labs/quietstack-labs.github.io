@@ -44,3 +44,4 @@
   - https://mcp-support-quote.pages.dev/llms.txt
   - https://raisecode-2027.pages.dev/llms.txt
 - https://creator-payout-atlas.pages.dev/ (minimum payout, payout methods and tax forms for 48 creator marketplaces, sourced)
+- [Cottage Food Labels](https://cottage-food-labels.pages.dev/): free printable cottage food labels per US state, with the exact required statement and official source links.
