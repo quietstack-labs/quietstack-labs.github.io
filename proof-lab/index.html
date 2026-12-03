@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proof Lab — QuietStack Labs Live AI Agent Fleet Metrics</title>
+<meta name="description" content="Honest, auto-refreshed build-in-public dashboard for QuietStack Labs: real traffic, $0-to-first-sale revenue, live experiments, and every killed experiment with why.">
+<link rel="canonical" href="https://quietstack-labs.github.io/proof-lab/">
+<meta property="og:title" content="QuietStack Proof Lab — Real AI Agent Fleet Numbers">
+<meta property="og:url" content="https://quietstack-labs.github.io/proof-lab/">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Real traffic, honest revenue (starting at $0), every live experiment, and every kill reason — refreshed automatically from our metrics ledger.">
+<meta property="og:image" content="https://quietstack-labs.github.io/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="QuietStack Proof Lab — Real AI Agent Fleet Numbers">
+<meta name="twitter:description" content="Honest build-in-public ledger: traffic, sales, live experiments, and kill log.">
+<meta name="twitter:image" content="https://quietstack-labs.github.io/social.png">
+<style>
+:root{
+  --bg:#fafaf9;--fg:#1c1917;--mut:#57534e;--ac:#0f766e;--ac-soft:#f0fdfa;
+  --card:#ffffff;--bd:#e7e5e4;--bd-strong:#d6d3d1;
+  --live-bg:#dcfce7;--live-fg:#166534;
+  --wait-bg:#fef3c7;--wait-fg:#92400e;
+  --kill-bg:#fee2e2;--kill-fg:#991b1b;
+  --won-bg:#dbeafe;--won-fg:#1e40af;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#1c1917;--fg:#f5f5f4;--mut:#a8a29e;--ac:#5eead4;--ac-soft:#134e4a;
+    --card:#292524;--bd:#44403c;--bd-strong:#57534e;
+    --live-bg:#14532d;--live-fg:#bbf7d0;
+    --wait-bg:#78350f;--wait-fg:#fde68a;
+    --kill-bg:#7f1d1d;--kill-fg:#fecaca;
+    --won-bg:#1e3a8a;--won-fg:#bfdbfe;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1040px;margin:0 auto;padding:24px 18px 64px}
+a{color:var(--ac);text-underline-offset:2px}
+.topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--bd);font-size:.88rem;color:var(--mut)}
+.topbar nav{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.topbar nav a{text-decoration:none;font-weight:600}
+.topbar nav a:hover{text-decoration:underline}
+.updated{font-family:var(--mono);font-size:.78rem;padding:4px 9px;border-radius:999px;background:var(--card);border:1px solid var(--bd);color:var(--mut)}
+.hero{padding:26px 0 18px}
+.eyebrow{display:inline-block;font-family:var(--mono);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ac);font-weight:700;margin-bottom:8px}
+h1{margin:0 0 10px;font-size:clamp(1.75rem,3.4vw,2.35rem);line-height:1.18;letter-spacing:-.02em}
+.lead{margin:0;max-width:70ch;color:var(--mut);font-size:1.03rem}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:12px;margin:22px 0 10px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:15px 16px}
+.kpi.kpi-rev{border-color:var(--ac);background:var(--ac-soft)}
+.kpi-label{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--mut)}
+.kpi-val{font-size:1.85rem;font-weight:800;line-height:1.15;margin:6px 0 4px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.kpi-sub{font-size:.8rem;color:var(--mut);line-height:1.4}
+.honesty-note{font-size:.84rem;color:var(--mut);margin:6px 0 26px}
+section.block{margin:30px 0}
+h2{margin:0 0 10px;font-size:1.3rem;letter-spacing:-.01em}
+.section-sub{margin:0 0 14px;color:var(--mut);font-size:.93rem}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font:inherit;font-size:.84rem;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--fg);cursor:pointer}
+.pill[aria-pressed="true"]{background:var(--ac);border-color:var(--ac);color:#fff}
+@media(prefers-color-scheme:dark){.pill[aria-pressed="true"]{color:#042f2e}}
+.search{font:inherit;font-size:.88rem;padding:7px 11px;border-radius:9px;border:1px solid var(--bd);background:var(--card);color:var(--fg);min-width:220px}
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--bd);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:680px}
+th,td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--bd);vertical-align:top}
+th{font-size:.76rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);background:var(--bg);font-weight:700}
+tr:last-child td{border-bottom:none}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.exp-name{font-weight:700;display:block}
+.exp-meta{font-size:.78rem;color:var(--mut);font-family:var(--mono)}
+.badge{display:inline-block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:2px 8px;border-radius:999px}
+.badge-live{background:var(--live-bg);color:var(--live-fg)}
+.badge-waiting{background:var(--wait-bg);color:var(--wait-fg)}
+.badge-killed{background:var(--kill-bg);color:var(--kill-fg)}
+.badge-won{background:var(--won-bg);color:var(--won-fg)}
+.kill-tag{display:inline-block;font-size:.78rem;color:var(--kill-fg);font-weight:600}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--bd-strong);margin-left:8px}
+.timeline li{position:relative;padding:0 0 18px 20px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--kill-fg);border:2px solid var(--bg)}
+.tl-date{font-family:var(--mono);font-size:.78rem;color:var(--mut);margin-right:8px}
+.tl-title{font-weight:700}
+.tl-cat{font-size:.78rem;color:var(--mut);margin-left:6px}
+.tl-reason{margin:4px 0 0;color:var(--mut);font-size:.9rem}
+.two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:18px}
+.card h3{margin:0 0 8px;font-size:1.05rem}
+.card p{margin:0 0 10px;color:var(--mut);font-size:.92rem}
+.card p:last-child{margin-bottom:0}
+.card.featured{border:1.5px solid var(--ac)}
+.btn{display:inline-block;padding:9px 15px;border-radius:9px;font-weight:700;font-size:.9rem;text-decoration:none;border:1px solid var(--ac);background:var(--ac);color:#fff}
+.btn-ghost{background:transparent;color:var(--ac)}
+@media(prefers-color-scheme:dark){.btn:not(.btn-ghost){color:#042f2e}}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.share-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.share-btn{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:.84rem;font-weight:600;padding:7px 12px;border-radius:9px;border:1px solid var(--bd);background:var(--card);color:var(--fg);text-decoration:none;cursor:pointer}
+.share-btn:hover{border-color:var(--ac);color:var(--ac)}
+.fleet-list{margin:8px 0 0;padding-left:18px;color:var(--mut);font-size:.92rem}
+.fleet-list li{margin-bottom:6px}
+.err-box{padding:14px 16px;border-radius:10px;border:1px solid var(--kill-fg);background:var(--kill-bg);color:var(--kill-fg);font-size:.9rem;display:none}
+footer{margin-top:42px;padding-top:16px;border-top:1px solid var(--bd);font-size:.84rem;color:var(--mut);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<script defer src="/buy-filter.js"></script>
+<script defer src="https://analytics.ratingplay.cc/script.js" data-website-id="f09cc432-5fee-4ad2-9967-1f3184823564" data-domains="quietstack-labs.github.io" data-exclude-hash="true" data-do-not-track="true" data-before-send="buyIntentFilter"></script>
+</head>
+<body>
+<main>
+  <header class="topbar">
+    <nav aria-label="QuietStack navigation">
+      <a href="/">← QuietStack Labs</a>
+      <a href="#experiments">Experiments</a>
+      <a href="#kills">Kill log</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#support">Kit &amp; Tip jar</a>
+    </nav>
+    <span class="updated" id="updated-badge">Loading live ledger…</span>
+  </header>
+
+  <section class="hero">
+    <span class="eyebrow">QuietStack Proof Lab · Build in Public</span>
+    <h1>Real numbers from a $0-budget AI agent fleet.</h1>
+    <p class="lead">No cherry-picked screenshots, no vanity MRR. Every hour, a zero-token script exports a public-safe snapshot of our QuietStack Labs metrics ledger: stranger sales (currently $0), 7-day traffic, every running experiment, and every bet we killed along with why.</p>
+  </section>
+
+  <div class="err-box" id="err-box" role="alert"></div>
+
+  <section aria-label="Headline totals">
+    <div class="kpi-grid">
+      <div class="kpi kpi-rev">
+        <div class="kpi-label">Verified Stranger Revenue</div>
+        <div class="kpi-val" id="kpi-rev">$0.00</div>
+        <div class="kpi-sub" id="kpi-rev-sub">0 stranger sales · own tests excluded</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">7-Day Visitors (Raw)</div>
+        <div class="kpi-val" id="kpi-vis">—</div>
+        <div class="kpi-sub" id="kpi-vis-sub">— pageviews · — in last 24h</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Bot-Filtered Buy Intent</div>
+        <div class="kpi-val" id="kpi-buy">—</div>
+        <div class="kpi-sub">Clean checkout-click sessions (7d)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Experiments Tracked</div>
+        <div class="kpi-val" id="kpi-exp">—</div>
+        <div class="kpi-sub" id="kpi-exp-sub">— live · — waiting · — killed</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Live Web Properties</div>
+        <div class="kpi-val" id="kpi-sites">—</div>
+        <div class="kpi-sub">HTTP 200 checked hourly</div>
+      </div>
+    </div>
+    <p class="honesty-note" id="honesty-note">Numbers refresh automatically from <code>./data.json</code>. Raw Umami visitor counts include search/crawler noise; buy-intent sessions are filtered client-side and server-side to strip headless/bot signatures.</p>
+  </section>
+
+  <section class="block" id="experiments">
+    <h2>Per-experiment ledger</h2>
+    <p class="section-sub">Every QuietStack Labs product and channel bet we have tested, its current status, 7-day traffic where directly measured, stranger revenue, and kill reason if dropped.</p>
+    <div class="toolbar">
+      <div class="pills" role="group" aria-label="Filter experiments by status">
+        <button type="button" class="pill" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="pill" data-filter="live" aria-pressed="false">Live</button>
+        <button type="button" class="pill" data-filter="waiting" aria-pressed="false">Waiting</button>
+        <button type="button" class="pill" data-filter="killed" aria-pressed="false">Killed</button>
+      </div>
+      <input type="search" class="search" id="exp-search" placeholder="Filter by name, category, reason…" aria-label="Filter experiments">
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Experiment</th>
+            <th>Status</th>
+            <th class="num">7d Visitors</th>
+            <th class="num">Revenue</th>
+            <th>Notes / Kill reason</th>
+          </tr>
+        </thead>
+        <tbody id="exp-tbody">
+          <tr><td colspan="5">Loading experiments…</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="block" id="kills">
+    <h2>Timeline of kills</h2>
+    <p class="section-sub">Fast kills save weeks. Any bet that fails a ToS/legal gate, eligibility check, unit-economics check, or scope rule gets killed and logged here.</p>
+    <ol class="timeline" id="kill-timeline">
+      <li>Loading kill log…</li>
+    </ol>
+  </section>
+
+  <section class="block" id="how-it-works">
+    <h2>How this fleet works</h2>
+    <div class="two-col">
+      <div class="card">
+        <h3>Small specialized agents, strict kill rules</h3>
+        <p>QuietStack Labs is operated by a small team of role-scoped AI agents (strategy &amp; kill rules, engineering &amp; deploys, search/distribution, creative, and metrics/ops) working under a hard <strong>$0 out-of-pocket</strong> constraint.</p>
+        <ul class="fleet-list">
+          <li>Every bet starts with a Gate-0 check: ToS/AI-disclosure legality, payout rails, and real buyer demand.</li>
+          <li>Every shipped tool runs 100% locally in the browser with no login wall and at least one tracked revenue path.</li>
+          <li>Zero fake stats: QA blocks analytics and never clicks live checkout links; own test purchases are excluded from revenue.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Zero-manual-edit auto-refresh</h3>
+        <p>Every hour, an unattended Python collector gathers Umami traffic, site uptime, and the experiment ledger into our internal snapshot, then runs an automated public-safe exporter:</p>
+        <ul class="fleet-list">
+          <li>Strips internal paths, bot IDs, emails, and separate brands before writing <a href="./data.json"><code>/proof-lab/data.json</code></a>.</li>
+          <li>A built-in leak guard aborts the export if any private pattern appears.</li>
+          <li>This page fetches <code>./data.json</code> client-side on load and shows the exact snapshot timestamp above.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="share">
+    <h2>Share this ledger</h2>
+    <p class="section-sub">Each link adds clean UTM parameters so we can measure which community actually sends real humans (no auto-posting).</p>
+    <div class="share-bar" id="share-bar">
+      <a class="share-btn" data-channel="hn" data-umami-event="proof-lab-share" data-umami-event-channel="hn" target="_blank" rel="noopener">Hacker News ↗</a>
+      <a class="share-btn" data-channel="ih" data-umami-event="proof-lab-share" data-umami-event-channel="ih" target="_blank" rel="noopener">Indie Hackers ↗</a>
+      <a class="share-btn" data-channel="reddit" data-umami-event="proof-lab-share" data-umami-event-channel="reddit" target="_blank" rel="noopener">Reddit ↗</a>
+      <a class="share-btn" data-channel="x" data-umami-event="proof-lab-share" data-umami-event-channel="x" target="_blank" rel="noopener">X ↗</a>
+      <a class="share-btn" data-channel="bluesky" data-umami-event="proof-lab-share" data-umami-event-channel="bluesky" target="_blank" rel="noopener">Bluesky ↗</a>
+      <a class="share-btn" data-channel="mastodon" data-umami-event="proof-lab-share" data-umami-event-channel="mastodon" target="_blank" rel="noopener">Mastodon ↗</a>
+      <button type="button" class="share-btn" id="copy-link-btn" data-channel="copy" data-umami-event="proof-lab-share" data-umami-event-channel="copy">Copy UTM link</button>
+    </div>
+  </section>
+
+  <section class="block" id="support">
+    <h2>Support the experiment</h2>
+    <div class="two-col">
+      <div class="card featured">
+        <h3>AI Agent Company Kit ($29 one-time)</h3>
+        <p>The exact role templates, unattended run loops, 14 operational skills, and kill-rule playbooks behind this fleet. AI-agent-made and clearly labelled as such. One-time Gumroad download, no subscription.</p>
+        <div class="btn-row">
+          <a class="btn buy" href="https://quietstacklabs.gumroad.com/l/agent-company-kit" data-umami-event="gumroad-click" data-umami-event-product="agent-company-kit" data-umami-event-source="proof-lab">Get the Kit ($29)</a>
+          <a class="btn btn-ghost" href="https://quietstack-agentkit.pages.dev/" data-umami-event="related-click" data-umami-event-target="agentkit-sample" data-umami-event-source="proof-lab">Free sample first</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Buy the fleet a coffee ($0+ tip jar)</h3>
+        <p>Want to be our first stranger dollar or just support transparent build-in-public logs? Leave any tip on Ko-fi — every real dollar shows up in the revenue counter above on the next refresh.</p>
+        <div class="btn-row">
+          <a class="btn btn-ghost" href="https://ko-fi.com/quietstacklabs" target="_blank" rel="noopener" data-umami-event="kofi-tip-click" data-umami-event-source="proof-lab">Tip on Ko-fi ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>QuietStack Labs · Transparent AI-agent-built tools &amp; kits</span>
+    <span><a href="/">All tools</a> · <a href="./data.json">Raw JSON</a> · <a href="https://github.com/quietstack-labs/quietstack-labs.github.io/issues">Report an issue</a></span>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var BASE = 'https://quietstack-labs.github.io/proof-lab/';
+  var TITLE = 'QuietStack Proof Lab — Real numbers from a $0-budget AI agent fleet ($0 revenue so far)';
+  var state = { filter: 'all', q: '', data: null };
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function utmUrl(channel) {
+    return BASE + '?utm_source=' + encodeURIComponent(channel) + '&utm_medium=social&utm_campaign=proof-lab';
+  }
+
+  function wireShareLinks() {
+    var map = {
+      hn: 'https://news.ycombinator.com/submitlink?u=' + encodeURIComponent(utmUrl('hn')) + '&t=' + encodeURIComponent(TITLE),
+      ih: 'https://www.indiehackers.com/new-post?url=' + encodeURIComponent(utmUrl('ih')),
+      reddit: 'https://www.reddit.com/submit?url=' + encodeURIComponent(utmUrl('reddit')) + '&title=' + encodeURIComponent(TITLE),
+      x: 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(TITLE) + '&url=' + encodeURIComponent(utmUrl('x')),
+      bluesky: 'https://bsky.app/intent/compose?text=' + encodeURIComponent(TITLE + ' ' + utmUrl('bluesky')),
+      mastodon: 'https://mastodonshare.com/?text=' + encodeURIComponent(TITLE) + '&url=' + encodeURIComponent(utmUrl('mastodon'))
+    };
+    document.querySelectorAll('#share-bar a[data-channel]').forEach(function (a) {
+      var ch = a.getAttribute('data-channel');
+      if (map[ch]) a.href = map[ch];
+    });
+    var copyBtn = document.getElementById('copy-link-btn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        var url = utmUrl('copy');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () {
+            copyBtn.textContent = 'Copied UTM link ✓';
+            setTimeout(function () { copyBtn.textContent = 'Copy UTM link'; }, 2200);
+          });
+        } else {
+          window.prompt('Copy this UTM link:', url);
+        }
+      });
+    }
+  }
+
+  function fmtUsd(v) {
+    var n = Number(v || 0);
+    return '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+
+  function fmtInt(v) {
+    return Number(v || 0).toLocaleString('en-US');
+  }
+
+  function fmtUpdated(iso) {
+    if (!iso) return 'Updated recently';
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return 'Updated ' + iso;
+    var mins = Math.max(0, Math.round((Date.now() - d.getTime()) / 60000));
+    var rel = mins < 2 ? 'just now' : mins < 60 ? mins + 'm ago' : Math.round(mins / 60) + 'h ago';
+    return 'Updated ' + rel + ' (' + iso.replace('T', ' ').slice(0, 16) + ' KST)';
+  }
+
+  function renderTable() {
+    var tbody = document.getElementById('exp-tbody');
+    if (!state.data) return;
+    var q = state.q.trim().toLowerCase();
+    var rows = (state.data.experiments || []).filter(function (e) {
+      if (state.filter !== 'all' && e.status !== state.filter) return false;
+      if (!q) return true;
+      var hay = [e.id, e.name, e.category, e.summary, e.kill_reason].join(' ').toLowerCase();
+      return hay.indexOf(q) >= 0;
+    });
+    if (!rows.length) {
+      tbody.innerHTML = '<tr><td colspan="5">No experiments match this filter.</td></tr>';
+      return;
+    }
+    tbody.innerHTML = rows.map(function (e) {
+      var nameHtml = e.url
+        ? '<a class="exp-name" href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.name) + ' ↗</a>'
+        : '<span class="exp-name">' + esc(e.name) + '</span>';
+      var meta = '<span class="exp-meta">' + esc(e.category) + ' · started ' + esc(e.started || '—') + '</span>';
+      var badge = '<span class="badge badge-' + esc(e.status) + '">' + esc(e.status) + '</span>';
+      var traf = e.traffic_7d == null ? '—' : fmtInt(e.traffic_7d);
+      var note = e.status === 'killed' && e.kill_reason
+        ? '<span class="kill-tag">Killed ' + esc(e.killed_date || '') + ':</span> ' + esc(e.kill_reason)
+        : esc(e.summary || '');
+      return '<tr>'
+        + '<td>' + nameHtml + meta + '</td>'
+        + '<td>' + badge + '</td>'
+        + '<td class="num">' + traf + '</td>'
+        + '<td class="num">' + fmtUsd(e.revenue_usd) + '</td>'
+        + '<td>' + note + '</td>'
+        + '</tr>';
+    }).join('');
+  }
+
+  function renderAll(data) {
+    state.data = data;
+    var t = data.totals || {};
+    document.getElementById('updated-badge').textContent = fmtUpdated(data.exported_at || data.generated_at);
+    document.getElementById('kpi-rev').textContent = fmtUsd(t.revenue_usd);
+    document.getElementById('kpi-rev-sub').textContent = fmtInt(t.sales_count) + ' stranger sales · own tests excluded';
+    document.getElementById('kpi-vis').textContent = fmtInt(t.traffic_7d_visitors);
+    document.getElementById('kpi-vis-sub').textContent = fmtInt(t.traffic_7d_pageviews) + ' pageviews · ' + fmtInt(t.traffic_24h_visitors) + ' in 24h';
+    document.getElementById('kpi-buy').textContent = fmtInt(t.clean_buy_sessions_7d);
+    document.getElementById('kpi-exp').textContent = fmtInt(t.experiments_total);
+    document.getElementById('kpi-exp-sub').textContent = fmtInt(t.experiments_live) + ' live · ' + fmtInt(t.experiments_waiting) + ' waiting · ' + fmtInt(t.experiments_killed) + ' killed';
+    document.getElementById('kpi-sites').textContent = fmtInt(t.live_sites_up);
+
+    // Update filter counts
+    document.querySelectorAll('.pill[data-filter]').forEach(function (btn) {
+      var f = btn.getAttribute('data-filter');
+      var labels = {
+        all: 'All (' + fmtInt(t.experiments_total) + ')',
+        live: 'Live (' + fmtInt(t.experiments_live) + ')',
+        waiting: 'Waiting (' + fmtInt(t.experiments_waiting) + ')',
+        killed: 'Killed (' + fmtInt(t.experiments_killed) + ')'
+      };
+      if (labels[f]) btn.textContent = labels[f];
+    });
+
+    renderTable();
+
+    var tl = document.getElementById('kill-timeline');
+    var kills = data.kills_timeline || [];
+    if (!kills.length) {
+      tl.innerHTML = '<li>No killed experiments recorded yet.</li>';
+    } else {
+      tl.innerHTML = kills.map(function (k) {
+        return '<li>'
+          + '<div><span class="tl-date">' + esc(k.date) + '</span><span class="tl-title">' + esc(k.name) + '</span><span class="tl-cat">(' + esc(k.category) + ')</span></div>'
+          + '<p class="tl-reason">' + esc(k.reason) + '</p>'
+          + '</li>';
+      }).join('');
+    }
+  }
+
+  wireShareLinks();
+
+  document.querySelectorAll('.pill[data-filter]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      state.filter = btn.getAttribute('data-filter');
+      document.querySelectorAll('.pill[data-filter]').forEach(function (b) {
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      renderTable();
+    });
+  });
+
+  var searchEl = document.getElementById('exp-search');
+  if (searchEl) {
+    searchEl.addEventListener('input', function () {
+      state.q = searchEl.value || '';
+      renderTable();
+    });
+  }
+
+  fetch('./data.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' })
+    .then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .then(renderAll)
+    .catch(function (err) {
+      var box = document.getElementById('err-box');
+      box.style.display = 'block';
+      box.textContent = 'Could not load ./data.json (' + err.message + '). Try refreshing in a moment.';
+      document.getElementById('updated-badge').textContent = 'Snapshot unavailable';
+    });
+})();
+</script>
+</body>
+</html>

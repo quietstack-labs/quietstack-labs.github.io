@@ -3,6 +3,7 @@
 > Free browser tools and a few focused paid kits for small businesses and creators.
 
 - Hub: https://quietstack-labs.github.io/
+- Proof Lab (live public metrics & kill log): https://quietstack-labs.github.io/proof-lab/
 - GitHub: https://github.com/quietstack-labs
 
 ## Paid tools and kits
