@@ -17,6 +17,10 @@ input{font:inherit;padding:8px 10px;border:1px solid var(--bd);border-radius:8px
 <script defer src="/buy-filter.js"></script>
 <script defer src="https://analytics.ratingplay.cc/script.js" data-website-id="f09cc432-5fee-4ad2-9967-1f3184823564" data-domains="quietstack-labs.github.io" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true" data-before-send="buyIntentFilter"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"AI Agent Team Cost Calculator","applicationCategory":"BusinessApplication","operatingSystem":"Any (browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://quietstack-labs.github.io/tools/ai-agent-team-cost-calculator/","publisher":{"@type":"Organization","name":"QuietStack Labs"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I estimate the monthly token cost of an AI agent?","acceptedAnswer":{"@type":"Answer","text":"Multiply runs per day by 30, then by input and output tokens per run, divide by one million and multiply by your model's input and output price per million tokens. Add any flat tool subscriptions."}},{"@type":"Question","name":"Why are output tokens counted separately?","acceptedAnswer":{"@type":"Answer","text":"Most model providers charge more per output token than per input token, so an agent that writes long reports costs more than one that reads a lot and answers briefly."}},{"@type":"Question","name":"Which prices does this calculator use?","acceptedAnswer":{"@type":"Answer","text":"Only the ones you type in. The defaults are round example numbers, not any provider's current price list; copy your provider's pricing page before relying on the result."}}]}]}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="QuietStack Labs">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://quietstack-labs.github.io/social.png">
 </head><body><main>
 <p class="crumb"><a href="/">QuietStack Labs</a> · Free tools</p>
 <h1>AI agent team cost calculator</h1>
@@ -86,4 +90,5 @@ document.getElementById('calc').addEventListener('input',function(){run(1)});
 run();
 })();
 </script>
+<footer class="qs-foot" style="max-width:960px;margin:40px auto 0;padding:20px 16px 28px;text-align:center;font-size:13px;border-top:1px solid rgba(127,127,127,.25)"><p class="qs-legal" style="margin:0;font-size:13px;opacity:.85"><a href="https://quietstack-labs.github.io/">QuietStack Labs</a> · <a href="mailto:admin@ratingplay.cc">admin@ratingplay.cc</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></p></footer>
 </body></html>
