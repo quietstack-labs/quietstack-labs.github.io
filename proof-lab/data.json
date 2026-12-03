@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "brand": "QuietStack Labs",
-  "generated_at": "2026-12-03T23:07:52+09:00",
-  "exported_at": "2026-12-03T23:08:33+09:00",
+  "generated_at": "2026-12-04T00:07:53+09:00",
+  "exported_at": "2026-12-04T00:08:32+09:00",
   "totals": {
     "revenue_usd": 0,
     "sales_count": 0,
     "revenue_note": "Verified stranger sales only. Own test purchases are excluded.",
     "revenue_checked_at": "2026-12-03T21:22:00+09:00",
-    "traffic_7d_visitors": 576,
-    "traffic_7d_pageviews": 770,
-    "traffic_24h_visitors": 220,
-    "traffic_24h_pageviews": 227,
+    "traffic_7d_visitors": 583,
+    "traffic_7d_pageviews": 777,
+    "traffic_24h_visitors": 215,
+    "traffic_24h_pageviews": 222,
     "traffic_note": "Raw 7-day Umami totals across QuietStack properties (includes crawler/search noise; buy-intent is bot-filtered).",
     "clean_buy_sessions_7d": 22,
     "live_sites_up": 31,
@@ -75,6 +75,19 @@
       "killed_date": null
     },
     {
+      "id": "E1-PORTGAP",
+      "name": "QuietScript (Local Meet Transcripts)",
+      "category": "Browser Extension",
+      "started": "2026-12-01",
+      "status": "live",
+      "url": "https://quietscript.pages.dev/",
+      "traffic_7d": 13,
+      "revenue_usd": 0.0,
+      "summary": "Local-only Google Meet caption-to-transcript browser extension (free TXT export, $12 one-time Pro).",
+      "kill_reason": null,
+      "killed_date": null
+    },
+    {
       "id": "ST1-STREAMROYALTY",
       "name": "Quiet Hours Ambient EP",
       "category": "Ambient Audio",
@@ -84,19 +97,6 @@
       "traffic_7d": 13,
       "revenue_usd": 0.0,
       "summary": "Functional ambient focus EP submitted for streaming distribution plus direct royalty-free download.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "E1-PORTGAP",
-      "name": "QuietScript (Local Meet Transcripts)",
-      "category": "Browser Extension",
-      "started": "2026-12-01",
-      "status": "live",
-      "url": "https://quietscript.pages.dev/",
-      "traffic_7d": 12,
-      "revenue_usd": 0.0,
-      "summary": "Local-only Google Meet caption-to-transcript browser extension (free TXT export, $12 one-time Pro).",
       "kill_reason": null,
       "killed_date": null
     },
