@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "brand": "QuietStack Labs",
-  "generated_at": "2026-12-04T08:07:57+09:00",
-  "exported_at": "2026-12-04T08:08:16+09:00",
+  "generated_at": "2026-12-04T09:07:57+09:00",
+  "exported_at": "2026-12-04T09:08:24+09:00",
   "totals": {
     "revenue_usd": 0,
     "sales_count": 0,
     "revenue_note": "Verified stranger sales only. Own test purchases are excluded.",
     "revenue_checked_at": "2026-12-03T21:22:00+09:00",
-    "traffic_7d_visitors": 637,
-    "traffic_7d_pageviews": 831,
-    "traffic_24h_visitors": 186,
-    "traffic_24h_pageviews": 191,
+    "traffic_7d_visitors": 642,
+    "traffic_7d_pageviews": 836,
+    "traffic_24h_visitors": 189,
+    "traffic_24h_pageviews": 194,
     "traffic_note": "Raw 7-day Umami totals across QuietStack properties (includes crawler/search noise; buy-intent is bot-filtered).",
     "clean_buy_sessions_7d": 23,
-    "live_sites_up": 34,
+    "live_sites_up": 35,
     "experiments_total": 41,
-    "experiments_live": 26,
+    "experiments_live": 25,
     "experiments_waiting": 5,
-    "experiments_killed": 10,
+    "experiments_killed": 11,
     "experiments_won": 0
   },
   "experiments": [
@@ -309,19 +309,6 @@
       "killed_date": null
     },
     {
-      "id": "VS1-VIDSYNDICATE",
-      "name": "Zero-Cost Video Syndication",
-      "category": "Media Distribution",
-      "started": "2026-12-03",
-      "status": "live",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "Cross-posting existing focus timers and tool demos to additional video search surfaces.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
       "id": "X3-LINESTICKER",
       "name": "LINE Creator Sticker Pack",
       "category": "Digital Stickers",
@@ -504,6 +491,19 @@
       "killed_date": "2026-12-02"
     },
     {
+      "id": "VS1-VIDSYNDICATE",
+      "name": "Zero-Cost Video Syndication",
+      "category": "Media Distribution",
+      "started": "2026-12-03",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Cross-posting existing focus timers and tool demos to additional video search surfaces.",
+      "kill_reason": "2026-12-04: Dailymotion 403 duration cap on new channel, 0/15 live; 5% ad share + 1,000-view unlock + $100 floor = ~0 EV | DIST: Dailymotion search titles/tags/playlists, team. St…",
+      "killed_date": "2026-12-04"
+    },
+    {
       "id": "X1-PODHANGUL",
       "name": "Hangul Minimalist POD Designs",
       "category": "Print-on-Demand",
@@ -557,6 +557,13 @@
     }
   ],
   "kills_timeline": [
+    {
+      "date": "2026-12-04",
+      "id": "VS1-VIDSYNDICATE",
+      "name": "Zero-Cost Video Syndication",
+      "category": "Media Distribution",
+      "reason": "2026-12-04: Dailymotion 403 duration cap on new channel, 0/15 live; 5% ad share + 1,000-view unlock + $100 floor = ~0 EV | DIST: Dailymotion search titles/tags/playlists, team. St…"
+    },
     {
       "date": "2026-12-02",
       "id": "X7-WEBGAME",
