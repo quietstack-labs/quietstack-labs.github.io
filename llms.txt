@@ -27,6 +27,10 @@
 - https://fatecard-2027.pages.dev/
 - https://quietstack-labs.github.io/calendar-2027/
 - https://quietstack-labs.github.io/cashcode-2027/
+- https://selfhost-breakeven.pages.dev/ (SaaS vs. self-hosting break-even calculator across 20 tools)
+- https://writerdeadlines.pages.dev/ (79 literary contest and magazine deadlines Dec 2026–Jun 2027 as a calendar feed)
+- https://garden-calendar-by-zip.pages.dev/ (NOAA frost dates and planting calendar by US ZIP code)
+- https://todo-switch-kit.pages.dev/ (local Microsoft To Do exporter to Todoist, TickTick, Apple Reminders, Markdown)
 
 ## Frequently Asked Questions
 - **Q: Do QuietStack Labs web apps require an account or upload private data?**
