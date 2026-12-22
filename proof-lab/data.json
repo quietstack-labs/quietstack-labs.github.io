@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "brand": "QuietStack Labs",
-  "generated_at": "2026-12-22T19:08:22+09:00",
-  "exported_at": "2026-12-22T19:12:29+09:00",
+  "generated_at": "2026-12-22T21:08:28+09:00",
+  "exported_at": "2026-12-22T21:09:16+09:00",
   "totals": {
     "revenue_usd": 0,
     "sales_count": 0,
     "revenue_note": "Verified stranger sales only. Own test purchases are excluded.",
     "revenue_checked_at": "2026-12-22T14:20:00+09:00",
-    "traffic_7d_visitors": 195,
-    "traffic_7d_pageviews": 247,
+    "traffic_7d_visitors": 192,
+    "traffic_7d_pageviews": 244,
     "traffic_24h_visitors": 49,
-    "traffic_24h_pageviews": 49,
+    "traffic_24h_pageviews": 50,
     "traffic_note": "Raw 7-day Umami totals across QuietStack properties (includes crawler/search noise; buy-intent is bot-filtered).",
     "clean_buy_sessions_7d": 0,
     "live_sites_up": 39,
@@ -55,7 +55,7 @@
       "started": "2026-12-03",
       "status": "killed",
       "url": "https://quietstack-labs.github.io/proof-lab/",
-      "traffic_7d": 27,
+      "traffic_7d": 21,
       "revenue_usd": 0.0,
       "summary": "Auto-refreshed public ledger of QuietStack Labs traffic, $0-to-first-sale revenue, live experiments, and kill log.",
       "kill_reason": "12/22 (not on KEEP list) was running | merges X8/K2",
@@ -114,6 +114,19 @@
       "killed_date": "2026-11-30"
     },
     {
+      "id": "CP1-CRAFTCHART",
+      "name": "Hangul Cross-Stitch & Craft Chart Generator",
+      "category": "Creator Tool",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": "https://hangul-stitch.pages.dev/",
+      "traffic_7d": 3,
+      "revenue_usd": 0.0,
+      "summary": "Code-generated Hangul cross-stitch and craft pattern generator with printable exports.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 19:00 launched | 12/01 Gate-0: Payhip+Gumroad PASS (Payhip needs team PayPal Business), Ravelry/LoveCrafts/Ko-fi FAIL; neither store b…",
+      "killed_date": "2026-12-01"
+    },
+    {
       "id": "WS1-SHEETSADDON",
       "name": "QuietStack Google Sheets Add-on",
       "category": "Workspace Add-on",
@@ -124,19 +137,6 @@
       "revenue_usd": 0.0,
       "summary": "Minimal-scope Google Sheets utility add-on submitted to Google Workspace Marketplace review.",
       "kill_reason": "12/22 (not on KEEP list) was waiting | 12/01 18:00 launched | accepted pb (Sonnet worker) | 12/01 Gate-0 GO: $0, no CASA, scope spreadsheets.currentonly only (container.ui/externa…",
-      "killed_date": "2026-12-01"
-    },
-    {
-      "id": "CP1-CRAFTCHART",
-      "name": "Hangul Cross-Stitch & Craft Chart Generator",
-      "category": "Creator Tool",
-      "started": "2026-12-01",
-      "status": "killed",
-      "url": "https://hangul-stitch.pages.dev/",
-      "traffic_7d": 1,
-      "revenue_usd": 0.0,
-      "summary": "Code-generated Hangul cross-stitch and craft pattern generator with printable exports.",
-      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 19:00 launched | 12/01 Gate-0: Payhip+Gumroad PASS (Payhip needs team PayPal Business), Ravelry/LoveCrafts/Ko-fi FAIL; neither store b…",
       "killed_date": "2026-12-01"
     },
     {
