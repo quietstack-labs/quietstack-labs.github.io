@@ -1,79 +1,27 @@
 {
   "schema_version": 1,
   "brand": "QuietStack Labs",
-  "generated_at": "2026-12-22T17:08:16+09:00",
-  "exported_at": "2026-12-22T17:09:17+09:00",
+  "generated_at": "2026-12-22T18:08:16+09:00",
+  "exported_at": "2026-12-22T18:09:46+09:00",
   "totals": {
     "revenue_usd": 0,
     "sales_count": 0,
     "revenue_note": "Verified stranger sales only. Own test purchases are excluded.",
     "revenue_checked_at": "2026-12-22T14:20:00+09:00",
-    "traffic_7d_visitors": 194,
-    "traffic_7d_pageviews": 246,
-    "traffic_24h_visitors": 53,
-    "traffic_24h_pageviews": 53,
+    "traffic_7d_visitors": 195,
+    "traffic_7d_pageviews": 247,
+    "traffic_24h_visitors": 50,
+    "traffic_24h_pageviews": 50,
     "traffic_note": "Raw 7-day Umami totals across QuietStack properties (includes crawler/search noise; buy-intent is bot-filtered).",
     "clean_buy_sessions_7d": 0,
     "live_sites_up": 39,
     "experiments_total": 43,
-    "experiments_live": 25,
-    "experiments_waiting": 5,
-    "experiments_killed": 13,
+    "experiments_live": 2,
+    "experiments_waiting": 0,
+    "experiments_killed": 41,
     "experiments_won": 0
   },
   "experiments": [
-    {
-      "id": "N1-PROOFLAB",
-      "name": "QuietStack Proof Lab (This Dashboard)",
-      "category": "Build-in-Public Hub",
-      "started": "2026-12-03",
-      "status": "live",
-      "url": "https://quietstack-labs.github.io/proof-lab/",
-      "traffic_7d": 27,
-      "revenue_usd": 0.0,
-      "summary": "Auto-refreshed public ledger of QuietStack Labs traffic, $0-to-first-sale revenue, live experiments, and kill log.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "W3-WEBTOOL",
-      "name": "US Code TT Overtime & UK Holiday Pay Calculators",
-      "category": "Free Web Tools + Pro Kits",
-      "started": "2026-12-01",
-      "status": "live",
-      "url": "https://tt-overtime-calculator.pages.dev/",
-      "traffic_7d": 19,
-      "revenue_usd": 0.0,
-      "summary": "Free browser calculators for 2026 W-2 Box 12 Code TT qualified overtime and UK irregular-hours holiday pay, paired with bulk CSV audit kits.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "SM1-ARRANGEME",
-      "name": "Easy Kalimba Tabs & Sheet Music",
-      "category": "Sheet Music / Reference",
-      "started": "2026-12-02",
-      "status": "live",
-      "url": "https://easy-kalimba-songs.pages.dev/",
-      "traffic_7d": 11,
-      "revenue_usd": 0.0,
-      "summary": "Public-domain kalimba tab library paired with printable sheet music distribution.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "CF1-COTTAGELABEL",
-      "name": "US Cottage Food Label Maker",
-      "category": "Free Web Tool",
-      "started": "2026-12-03",
-      "status": "live",
-      "url": "https://cottage-food-labels.pages.dev/",
-      "traffic_7d": 7,
-      "revenue_usd": 0.0,
-      "summary": "Printable Avery-ready cottage food labels with each US state's required legal wording and official statute links.",
-      "kill_reason": null,
-      "killed_date": null
-    },
     {
       "id": "KD1-DRAMATRIP",
       "name": "DramaTrip Filming Locations Map",
@@ -84,214 +32,6 @@
       "traffic_7d": 5,
       "revenue_usd": 0.0,
       "summary": "Interactive map of on-air K-drama filming locations with nearest transit stations and Korean taxi labels.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "CP1-CRAFTCHART",
-      "name": "Hangul Cross-Stitch & Craft Chart Generator",
-      "category": "Creator Tool",
-      "started": "2026-12-01",
-      "status": "live",
-      "url": "https://hangul-stitch.pages.dev/",
-      "traffic_7d": 1,
-      "revenue_usd": 0.0,
-      "summary": "Code-generated Hangul cross-stitch and craft pattern generator with printable exports.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "LC1-LUNARCAL",
-      "name": "Korean Lunar Birthday Calendar",
-      "category": "Free Web Tool + ICS",
-      "started": "2026-12-03",
-      "status": "live",
-      "url": "https://lunar-birthday-calendar.pages.dev/",
-      "traffic_7d": 1,
-      "revenue_usd": 0.0,
-      "summary": "Bilingual EN/KO KASI-verified Korean lunar birthday & jesa calendar feed for Google/Apple Calendar.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "AFF1-PAYROLL",
-      "name": "Payroll SaaS Affiliate Layer",
-      "category": "B2B Affiliate",
-      "started": "2026-12-02",
-      "status": "live",
-      "url": "https://tt-overtime-calculator.pages.dev/",
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "Approved B2B payroll partner links layered contextually onto our free overtime/payroll calculators.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "BT1-BOOTHVRC",
-      "name": "BOOTH 3D & Creator Assets (JP)",
-      "category": "3D / Digital Assets",
-      "started": "2026-12-01",
-      "status": "live",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "Parametric 3D props and digital assets listed on BOOTH for JP creator workflows.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "E1-PORTGAP",
-      "name": "QuietScript (Local Meet Transcripts)",
-      "category": "Browser Extension",
-      "started": "2026-12-01",
-      "status": "live",
-      "url": "https://quietscript.pages.dev/",
-      "traffic_7d": 0,
-      "revenue_usd": 0.0,
-      "summary": "Local-only Google Meet caption-to-transcript browser extension (free TXT export, $12 one-time Pro).",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "F1-FRAMER",
-      "name": "Lanternfield Framer Template",
-      "category": "Website Templates",
-      "started": "2026-12-01",
-      "status": "live",
-      "url": "https://gray-feedback-992807.framer.app/",
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "Framer website template for RV parks and glamping sites ($29 one-time + Framer partner referral layer).",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "G1-GODOTSFX",
-      "name": "SeedSFX Procedural Audio Plugin (Godot)",
-      "category": "Developer Tools",
-      "started": "2026-12-01",
-      "status": "live",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "Procedural sound-effect generator plugin for Godot developers (free Lite + paid Pro pack).",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "H2-RECYCLE",
-      "name": "Open-Eligibility AI Hackathons",
-      "category": "Hackathon",
-      "started": "2026-12-01",
-      "status": "live",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "Targeting verified open-eligibility hackathons with reusable tooling after strict eligibility-first gating.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "IC1-ICONSCOUT",
-      "name": "Vector Icons & Lottie Micro-Animations",
-      "category": "Design Assets",
-      "started": "2026-12-03",
-      "status": "live",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "48 vector icons and 6 Lottie animations built; contributor application submitted.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "K2-AGENTKIT",
-      "name": "AI Agent Company Kit ($29)",
-      "category": "Digital Kit",
-      "started": "2026-12-02",
-      "status": "live",
-      "url": "https://quietstack-agentkit.pages.dev/",
-      "traffic_7d": 0,
-      "revenue_usd": 0.0,
-      "summary": "Roles, unattended loops, skills, and kill rules for running a small team of AI agents (clearly labelled AI-made), with free sample ZIP.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "P1-PRINTFILES",
-      "name": "Parametric 3D-Printable Utility Models",
-      "category": "3D Print Files",
-      "started": "2026-12-02",
-      "status": "live",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "Code-generated functional 3D-printable organizers for creator reward programs.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "PB1-PROMPTBASE",
-      "name": "Structured Workflow Prompt Packs",
-      "category": "Prompt Marketplace",
-      "started": "2026-12-02",
-      "status": "live",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "Evaluating structured prompt marketplace listings after payout-rail and ToS verification.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "SA1-STOCKAUDIO",
-      "name": "Procedural SFX & Stock Audio Pack",
-      "category": "Audio Assets",
-      "started": "2026-12-02",
-      "status": "live",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "63-file procedural WAV sound effects pack live on itch.io, Ko-fi, and Payhip.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "SH1-SHARECARD",
-      "name": "Sh1 Sharecard",
-      "category": "VIRAL-LOOP",
-      "started": "2026-12-03",
-      "status": "live",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "Share cards (PNG + text + utm deep link) on the 3 most-visited tools turn existing users into referrers",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "ST1-STREAMROYALTY",
-      "name": "Quiet Hours Ambient EP",
-      "category": "Ambient Audio",
-      "started": "2026-12-03",
-      "status": "live",
-      "url": "https://quiet-hours-ambient.pages.dev/",
-      "traffic_7d": 0,
-      "revenue_usd": 0.0,
-      "summary": "Functional ambient focus EP submitted for streaming distribution plus direct royalty-free download.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "U1-UNITYSFX",
-      "name": "SeedSFX Procedural Audio (Unity)",
-      "category": "Developer Tools",
-      "started": "2026-12-02",
-      "status": "live",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "Porting the procedural SFX workflow to Unity developer tooling.",
       "kill_reason": null,
       "killed_date": null
     },
@@ -309,108 +49,134 @@
       "killed_date": null
     },
     {
-      "id": "X3-LINESTICKER",
-      "name": "LINE Creator Sticker Pack",
-      "category": "Digital Stickers",
-      "started": "2026-12-01",
-      "status": "live",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "24-sticker pack prepared with AI-use disclosure; waiting on platform account login.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "X8-BUILDINPUBLIC",
-      "name": "Build-in-Public Transparency Channel",
-      "category": "Media / Distribution",
-      "started": "2026-12-01",
-      "status": "live",
+      "id": "N1-PROOFLAB",
+      "name": "QuietStack Proof Lab (This Dashboard)",
+      "category": "Build-in-Public Hub",
+      "started": "2026-12-03",
+      "status": "killed",
       "url": "https://quietstack-labs.github.io/proof-lab/",
-      "traffic_7d": null,
+      "traffic_7d": 27,
       "revenue_usd": 0.0,
-      "summary": "Publishing honest fleet metrics, kill logs, and AI-made disclosures; consolidated into Proof Lab.",
-      "kill_reason": null,
-      "killed_date": null
+      "summary": "Auto-refreshed public ledger of QuietStack Labs traffic, $0-to-first-sale revenue, live experiments, and kill log.",
+      "kill_reason": "12/22 (not on KEEP list) was running | merges X8/K2",
+      "killed_date": "2026-12-03"
     },
     {
-      "id": "Z1-ZAZZLEHANGUL",
-      "name": "Customizable Hangul Printables (Zazzle)",
-      "category": "Print-on-Demand",
-      "started": "2026-12-02",
-      "status": "live",
-      "url": null,
-      "traffic_7d": null,
+      "id": "W3-WEBTOOL",
+      "name": "US Code TT Overtime & UK Holiday Pay Calculators",
+      "category": "Free Web Tools + Pro Kits",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": "https://tt-overtime-calculator.pages.dev/",
+      "traffic_7d": 19,
       "revenue_usd": 0.0,
-      "summary": "12 customizable Hangul print-on-demand products live on Zazzle, cross-linked from Hangul Stitch.",
-      "kill_reason": null,
-      "killed_date": null
+      "summary": "Free browser calculators for 2026 W-2 Box 12 Code TT qualified overtime and UK irregular-hours holiday pay, paired with bulk CSV audit kits.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 research done: picks = (1) US qualified-overtime/W-2 code TT employer bulk $29, (2) UK irregular-hours holiday pay $19; build handoffs…",
+      "killed_date": "2026-12-01"
+    },
+    {
+      "id": "SM1-ARRANGEME",
+      "name": "Easy Kalimba Tabs & Sheet Music",
+      "category": "Sheet Music / Reference",
+      "started": "2026-12-02",
+      "status": "killed",
+      "url": "https://easy-kalimba-songs.pages.dev/",
+      "traffic_7d": 11,
+      "revenue_usd": 0.0,
+      "summary": "Public-domain kalimba tab library paired with printable sheet music distribution.",
+      "kill_reason": "12/22 (not on KEEP list) was running (DOUBLE-DOWN 12/04: 19 live, carol Shorts ~3k views, 0 buy clicks -> fix Short-to-store path, 2 Shorts/day to 12/25)",
+      "killed_date": "2026-12-02"
+    },
+    {
+      "id": "CF1-COTTAGELABEL",
+      "name": "US Cottage Food Label Maker",
+      "category": "Free Web Tool",
+      "started": "2026-12-03",
+      "status": "killed",
+      "url": "https://cottage-food-labels.pages.dev/",
+      "traffic_7d": 7,
+      "revenue_usd": 0.0,
+      "summary": "Printable Avery-ready cottage food labels with each US state's required legal wording and official statute links.",
+      "kill_reason": "299 | killed 12/22 (not on KEEP list) was running",
+      "killed_date": "2026-12-03"
     },
     {
       "id": "ATL-SRR",
       "name": "Sprint Risk Radar (Atlassian Marketplace)",
       "category": "B2B Marketplace App",
       "started": "2026-11-30",
-      "status": "waiting",
+      "status": "killed",
       "url": "https://sprint-risk-radar-docs.pages.dev/",
       "traffic_7d": 3,
       "revenue_usd": 0.0,
       "summary": "Jira sprint risk analysis app submitted to Atlassian Marketplace; currently awaiting marketplace review.",
-      "kill_reason": null,
-      "killed_date": null
+      "kill_reason": "12/22 (not on KEEP list) was waiting | in review",
+      "killed_date": "2026-11-30"
     },
     {
       "id": "WS1-SHEETSADDON",
       "name": "QuietStack Google Sheets Add-on",
       "category": "Workspace Add-on",
       "started": "2026-12-01",
-      "status": "waiting",
+      "status": "killed",
       "url": "https://quietstack-sheets.pages.dev/",
       "traffic_7d": 3,
       "revenue_usd": 0.0,
       "summary": "Minimal-scope Google Sheets utility add-on submitted to Google Workspace Marketplace review.",
-      "kill_reason": null,
-      "killed_date": null
+      "kill_reason": "12/22 (not on KEEP list) was waiting | 12/01 18:00 launched | accepted pb (Sonnet worker) | 12/01 Gate-0 GO: $0, no CASA, scope spreadsheets.currentonly only (container.ui/externa…",
+      "killed_date": "2026-12-01"
     },
     {
-      "id": "K1-KAGGLE",
-      "name": "Kaggle Tabular / ML Competitions",
-      "category": "Data Science Prizes",
+      "id": "CP1-CRAFTCHART",
+      "name": "Hangul Cross-Stitch & Craft Chart Generator",
+      "category": "Creator Tool",
       "started": "2026-12-01",
-      "status": "waiting",
+      "status": "killed",
+      "url": "https://hangul-stitch.pages.dev/",
+      "traffic_7d": 1,
+      "revenue_usd": 0.0,
+      "summary": "Code-generated Hangul cross-stitch and craft pattern generator with printable exports.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 19:00 launched | 12/01 Gate-0: Payhip+Gumroad PASS (Payhip needs team PayPal Business), Ravelry/LoveCrafts/Ko-fi FAIL; neither store b…",
+      "killed_date": "2026-12-01"
+    },
+    {
+      "id": "LC1-LUNARCAL",
+      "name": "Korean Lunar Birthday Calendar",
+      "category": "Free Web Tool + ICS",
+      "started": "2026-12-03",
+      "status": "killed",
+      "url": "https://lunar-birthday-calendar.pages.dev/",
+      "traffic_7d": 1,
+      "revenue_usd": 0.0,
+      "summary": "Bilingual EN/KO KASI-verified Korean lunar birthday & jesa calendar feed for Google/Apple Calendar.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/03 LIVE lunar-birthday-calendar.pages.dev (KO /ko/), 11/11 tests vs 157 KASI rows, GCal subscription verified; revenue: Ko-fi tip live, G…",
+      "killed_date": "2026-12-03"
+    },
+    {
+      "id": "AFF1-PAYROLL",
+      "name": "Payroll SaaS Affiliate Layer",
+      "category": "B2B Affiliate",
+      "started": "2026-12-02",
+      "status": "killed",
+      "url": "https://tt-overtime-calculator.pages.dev/",
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Approved B2B payroll partner links layered contextually onto our free overtime/payroll calculators.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/02 16:15 launched | 12/02 FOCUS: layered on W3 traffic | 12/03: Patriot Software APPROVED on Impact ($150/sale, 30-day cookie, W-8 done);…",
+      "killed_date": "2026-12-02"
+    },
+    {
+      "id": "BT1-BOOTHVRC",
+      "name": "BOOTH 3D & Creator Assets (JP)",
+      "category": "3D / Digital Assets",
+      "started": "2026-12-01",
+      "status": "killed",
       "url": null,
       "traffic_7d": null,
       "revenue_usd": 0.0,
-      "summary": "Baseline entry submitted on Smart Buildings benchmark; awaiting leaderboard evaluation.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "X2-STOCKPATTERN",
-      "name": "Generative Seamless Stock Patterns",
-      "category": "Stock Assets",
-      "started": "2026-12-01",
-      "status": "waiting",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "Seamless vector/raster pattern sets submitted with required AI-generated disclosure labels.",
-      "kill_reason": null,
-      "killed_date": null
-    },
-    {
-      "id": "X6-NOTION",
-      "name": "QuietStack Notion Templates",
-      "category": "Templates",
-      "started": "2026-12-01",
-      "status": "waiting",
-      "url": null,
-      "traffic_7d": null,
-      "revenue_usd": 0.0,
-      "summary": "3 free Notion templates submitted to Notion Marketplace review; paid-seller onboarding pending.",
-      "kill_reason": null,
-      "killed_date": null
+      "summary": "Parametric 3D props and digital assets listed on BOOTH for JP creator workflows.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 18:00 launched | 12/01 Gate-0 GO: KR seller OK, payout PayPal only, fee 5.6%+45 JPY (free items 0), no AI ban found (shop-team-made-on…",
+      "killed_date": "2026-12-01"
     },
     {
       "id": "C1-CANVA",
@@ -426,6 +192,19 @@
       "killed_date": "2026-12-01"
     },
     {
+      "id": "E1-PORTGAP",
+      "name": "QuietScript (Local Meet Transcripts)",
+      "category": "Browser Extension",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": "https://quietscript.pages.dev/",
+      "traffic_7d": 0,
+      "revenue_usd": 0.0,
+      "summary": "Local-only Google Meet caption-to-transcript browser extension (free TXT export, $12 one-time Pro).",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 22:05 launched | 12/01 Gate-0 GO (narrow): QuietScript = local-only Google Meet caption->transcript, free TXT, Pro $12 one-time Gumroa…",
+      "killed_date": "2027-01-15"
+    },
+    {
       "id": "ENT1-SEASONTIX",
       "name": "Ent1 Seasontix",
       "category": "ENTERTAINMENT",
@@ -439,6 +218,32 @@
       "killed_date": "2026-12-05"
     },
     {
+      "id": "F1-FRAMER",
+      "name": "Lanternfield Framer Template",
+      "category": "Website Templates",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": "https://gray-feedback-992807.framer.app/",
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Framer website template for RV parks and glamping sites ($29 one-time + Framer partner referral layer).",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 gate PASS: $0 account, 0% fee via Gumroad checkout, referral via Dub (KR bank/stablecoin OK), 50% x 12mo, $200 min payout, instant pub…",
+      "killed_date": "2026-12-01"
+    },
+    {
+      "id": "G1-GODOTSFX",
+      "name": "SeedSFX Procedural Audio Plugin (Godot)",
+      "category": "Developer Tools",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Procedural sound-effect generator plugin for Godot developers (free Lite + paid Pro pack).",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 gate GO itch.io only (Fab no Godot support); Pro $4.99 pay-more; Lite to Godot Asset Store; HIGH demand risk: free MIT rivals gdfxr/Go…",
+      "killed_date": "2027-01-15"
+    },
+    {
       "id": "H1-AWSMSP",
       "name": "AWS MSP AI Hackathon Entry",
       "category": "Hackathon",
@@ -450,6 +255,84 @@
       "summary": "Evaluated hackathon eligibility before building.",
       "kill_reason": "Official rules restricted entry to AWS Partner Network organizations/employees (summary box was misleading).",
       "killed_date": "2026-12-01"
+    },
+    {
+      "id": "H2-RECYCLE",
+      "name": "Open-Eligibility AI Hackathons",
+      "category": "Hackathon",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Targeting verified open-eligibility hackathons with reusable tooling after strict eligibility-first gating.",
+      "kill_reason": "12/22 (not on KEEP list) was running | candidates: Open Agentic Web (Jan 11), Cloud9xJetBrains (Jan 12), PICO Space (Feb 1), Arbiter Hacks (Dec 21), HETIC AI Agents for Founders (…",
+      "killed_date": "2026-12-01"
+    },
+    {
+      "id": "IC1-ICONSCOUT",
+      "name": "Vector Icons & Lottie Micro-Animations",
+      "category": "Design Assets",
+      "started": "2026-12-03",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "48 vector icons and 6 Lottie animations built; contributor application submitted.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/03 contributor app submitted, 48 icons+6 Lottie built, hub+Gumroad live. DIST: marketplace search + free sample pack on our Pages hub, te…",
+      "killed_date": "2026-12-03"
+    },
+    {
+      "id": "K1-KAGGLE",
+      "name": "Kaggle Tabular / ML Competitions",
+      "category": "Data Science Prizes",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Baseline entry submitted on Smart Buildings benchmark; awaiting leaderboard evaluation.",
+      "kill_reason": "12/22 (not on KEEP list) was waiting | 12/01 15:55 launched | 12/01 Gate-0 GO (conditional): NeurIPS 2026 Smart Buildings paper track ($10K over 12 places, EV ~$80, prize-only rev…",
+      "killed_date": "2026-12-01"
+    },
+    {
+      "id": "K2-AGENTKIT",
+      "name": "AI Agent Company Kit ($29)",
+      "category": "Digital Kit",
+      "started": "2026-12-02",
+      "status": "killed",
+      "url": "https://quietstack-agentkit.pages.dev/",
+      "traffic_7d": 0,
+      "revenue_usd": 0.0,
+      "summary": "Roles, unattended loops, skills, and kill rules for running a small team of AI agents (clearly labelled AI-made), with free sample ZIP.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/02 launched",
+      "killed_date": "2026-12-02"
+    },
+    {
+      "id": "P1-PRINTFILES",
+      "name": "Parametric 3D-Printable Utility Models",
+      "category": "3D Print Files",
+      "started": "2026-12-02",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Code-generated functional 3D-printable organizers for creator reward programs.",
+      "kill_reason": "12/22 (not on KEEP list) was running | evidence: blog.bambulab.com/rethinking-rewards-makerworld-boost-system, makerworld.com/en/exclusive-model-policy, cartmango.com/how-to-sell-…",
+      "killed_date": "2026-12-02"
+    },
+    {
+      "id": "PB1-PROMPTBASE",
+      "name": "Structured Workflow Prompt Packs",
+      "category": "Prompt Marketplace",
+      "started": "2026-12-02",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Evaluating structured prompt marketplace listings after payout-rail and ToS verification.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/02 run 15 launched , | 12/02 Gate-0 PASS: 80% share, Stripe Express($30 min)/Zoneless USDC(KYC); KR confirm after 1st submission; niches…",
+      "killed_date": "2026-12-02"
     },
     {
       "id": "R1-REDTEAM",
@@ -478,6 +361,32 @@
       "killed_date": "2026-12-01"
     },
     {
+      "id": "SA1-STOCKAUDIO",
+      "name": "Procedural SFX & Stock Audio Pack",
+      "category": "Audio Assets",
+      "started": "2026-12-02",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "63-file procedural WAV sound effects pack live on itch.io, Ko-fi, and Payhip.",
+      "kill_reason": "12/22 (not on KEEP list) was running | | 12/02: 63-WAV pack LIVE on itch + Ko-fi + Payhip (min $3, cross-links SeedSFX); no other open no-ID stock-audio site; Pond5 waits on email…",
+      "killed_date": "2026-12-02"
+    },
+    {
+      "id": "SH1-SHARECARD",
+      "name": "Sh1 Sharecard",
+      "category": "VIRAL-LOOP",
+      "started": "2026-12-03",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Share cards (PNG + text + utm deep link) on the 3 most-visited tools turn existing users into referrers",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/03 LIVE on tt-overtime, landlord-tracker-2027, mcp-support-quote; launch-ready + human-craft passed; human-count mismatch with team flagg…",
+      "killed_date": "2026-12-03"
+    },
+    {
       "id": "SR1-SPOILERFREE-EPL",
       "name": "Sr1 Spoilerfree Epl",
       "category": "SPORTS-VIEWER",
@@ -491,6 +400,19 @@
       "killed_date": "2026-12-05"
     },
     {
+      "id": "ST1-STREAMROYALTY",
+      "name": "Quiet Hours Ambient EP",
+      "category": "Ambient Audio",
+      "started": "2026-12-03",
+      "status": "killed",
+      "url": "https://quiet-hours-ambient.pages.dev/",
+      "traffic_7d": 0,
+      "revenue_usd": 0.0,
+      "summary": "Functional ambient focus EP submitted for streaming distribution plus direct royalty-free download.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/03 submitted RouteNote (In Review), Gumroad+Pages+YT live. DIST: Spotify/Apple search + our YouTube upload of same track + Pages hub, team",
+      "killed_date": "2026-12-03"
+    },
+    {
       "id": "T1-TGMOSSDIAL",
       "name": "Telegram Mini-App Game Prototype",
       "category": "Messaging Games",
@@ -501,6 +423,19 @@
       "revenue_usd": 0.0,
       "summary": "Tested Telegram Mini-App distribution with Stars invoicing.",
       "kill_reason": "Killed under portfolio scope reset (no game projects; focus strictly on utility tools and B2B/creator kits).",
+      "killed_date": "2026-12-02"
+    },
+    {
+      "id": "U1-UNITYSFX",
+      "name": "SeedSFX Procedural Audio (Unity)",
+      "category": "Developer Tools",
+      "started": "2026-12-02",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Porting the procedural SFX workflow to Unity developer tooling.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/02 16:15 launched",
       "killed_date": "2026-12-02"
     },
     {
@@ -543,6 +478,32 @@
       "killed_date": "2026-12-01"
     },
     {
+      "id": "X2-STOCKPATTERN",
+      "name": "Generative Seamless Stock Patterns",
+      "category": "Stock Assets",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Seamless vector/raster pattern sets submitted with required AI-generated disclosure labels.",
+      "kill_reason": "12/22 (not on KEEP list) was waiting | 12/01 Gate-0: Adobe OK only with gen-AI label (fix the 50 in review now or withdraw+resubmit); Freepik AUP bans bot use -> no uploads | 12/0…",
+      "killed_date": "2026-12-01"
+    },
+    {
+      "id": "X3-LINESTICKER",
+      "name": "LINE Creator Sticker Pack",
+      "category": "Digital Stickers",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "24-sticker pack prepared with AI-use disclosure; waiting on platform account login.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 Gate-0: LINE OK with AI-use disclosure | 12/01 set ready (Persi, 24 stickers, zip ok); BLOCKED on team LINE login (team ); kill if not…",
+      "killed_date": "2026-12-01"
+    },
+    {
       "id": "X4-KLEARN",
       "name": "Korean Alphabet Printable Workbooks",
       "category": "Edu Printables",
@@ -569,6 +530,19 @@
       "killed_date": "2026-12-01"
     },
     {
+      "id": "X6-NOTION",
+      "name": "QuietStack Notion Templates",
+      "category": "Templates",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "3 free Notion templates submitted to Notion Marketplace review; paid-seller onboarding pending.",
+      "kill_reason": "12/22 (not on KEEP list) was waiting | 12/01 DoD PASS: 3/3 free templates in Notion review + 3/3 on Prototion; paid seller (Stripe, Korea OK) application in review (months). 0 ins…",
+      "killed_date": "2026-12-01"
+    },
+    {
       "id": "X7-WEBGAME",
       "name": "Browser Puzzle Game Prototype",
       "category": "Web Games",
@@ -580,9 +554,49 @@
       "summary": "30-level browser puzzle prototype built to test web game portals.",
       "kill_reason": "Killed under portfolio scope reset (no games; focus strictly on utility tools and B2B/creator kits).",
       "killed_date": "2026-12-02"
+    },
+    {
+      "id": "X8-BUILDINPUBLIC",
+      "name": "Build-in-Public Transparency Channel",
+      "category": "Media / Distribution",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": "https://quietstack-labs.github.io/proof-lab/",
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Publishing honest fleet metrics, kill logs, and AI-made disclosures; consolidated into Proof Lab.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 Gate-0: channels narrowed to Gumroad kit + Substack, both with explicit AI-made disclosure; HN/dev.to/beehiiv/Buttondown banned for us…",
+      "killed_date": "2026-12-01"
+    },
+    {
+      "id": "Z1-ZAZZLEHANGUL",
+      "name": "Customizable Hangul Printables (Zazzle)",
+      "category": "Print-on-Demand",
+      "started": "2026-12-02",
+      "status": "killed",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "12 customizable Hangul print-on-demand products live on Zazzle, cross-linked from Hangul Stitch.",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/02 launched; DIST = Pinterest + Zazzle tags + hangul-stitch.pages.dev cross-link | 12/02 LIVE early: 12 customizable products at zazzle.c…",
+      "killed_date": "2026-12-02"
     }
   ],
   "kills_timeline": [
+    {
+      "date": "2027-01-15",
+      "id": "G1-GODOTSFX",
+      "name": "SeedSFX Procedural Audio Plugin (Godot)",
+      "category": "Developer Tools",
+      "reason": "12/22 (not on KEEP list) was running | 12/01 gate GO itch.io only (Fab no Godot support); Pro $4.99 pay-more; Lite to Godot Asset Store; HIGH demand risk: free MIT rivals gdfxr/Go…"
+    },
+    {
+      "date": "2027-01-15",
+      "id": "E1-PORTGAP",
+      "name": "QuietScript (Local Meet Transcripts)",
+      "category": "Browser Extension",
+      "reason": "12/22 (not on KEEP list) was running | 12/01 22:05 launched | 12/01 Gate-0 GO (narrow): QuietScript = local-only Google Meet caption->transcript, free TXT, Pro $12 one-time Gumroa…"
+    },
     {
       "date": "2026-12-05",
       "id": "SR1-SPOILERFREE-EPL",
@@ -605,6 +619,55 @@
       "reason": "2026-12-04: Dailymotion 403 duration cap on new channel, 0/15 live; 5% ad share + 1,000-view unlock + $100 floor = ~0 EV | DIST: Dailymotion search titles/tags/playlists, team. St…"
     },
     {
+      "date": "2026-12-03",
+      "id": "ST1-STREAMROYALTY",
+      "name": "Quiet Hours Ambient EP",
+      "category": "Ambient Audio",
+      "reason": "12/22 (not on KEEP list) was running | 12/03 submitted RouteNote (In Review), Gumroad+Pages+YT live. DIST: Spotify/Apple search + our YouTube upload of same track + Pages hub, team"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "SH1-SHARECARD",
+      "name": "Sh1 Sharecard",
+      "category": "VIRAL-LOOP",
+      "reason": "12/22 (not on KEEP list) was running | 12/03 LIVE on tt-overtime, landlord-tracker-2027, mcp-support-quote; launch-ready + human-craft passed; human-count mismatch with team flagg…"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "N1-PROOFLAB",
+      "name": "QuietStack Proof Lab (This Dashboard)",
+      "category": "Build-in-Public Hub",
+      "reason": "12/22 (not on KEEP list) was running | merges X8/K2"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "LC1-LUNARCAL",
+      "name": "Korean Lunar Birthday Calendar",
+      "category": "Free Web Tool + ICS",
+      "reason": "12/22 (not on KEEP list) was running | 12/03 LIVE lunar-birthday-calendar.pages.dev (KO /ko/), 11/11 tests vs 157 KASI rows, GCal subscription verified; revenue: Ko-fi tip live, G…"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "IC1-ICONSCOUT",
+      "name": "Vector Icons & Lottie Micro-Animations",
+      "category": "Design Assets",
+      "reason": "12/22 (not on KEEP list) was running | 12/03 contributor app submitted, 48 icons+6 Lottie built, hub+Gumroad live. DIST: marketplace search + free sample pack on our Pages hub, te…"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "CF1-COTTAGELABEL",
+      "name": "US Cottage Food Label Maker",
+      "category": "Free Web Tool",
+      "reason": "299 | killed 12/22 (not on KEEP list) was running"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "Z1-ZAZZLEHANGUL",
+      "name": "Customizable Hangul Printables (Zazzle)",
+      "category": "Print-on-Demand",
+      "reason": "12/22 (not on KEEP list) was running | 12/02 launched; DIST = Pinterest + Zazzle tags + hangul-stitch.pages.dev cross-link | 12/02 LIVE early: 12 customizable products at zazzle.c…"
+    },
+    {
       "date": "2026-12-02",
       "id": "X7-WEBGAME",
       "name": "Browser Puzzle Game Prototype",
@@ -620,10 +683,73 @@
     },
     {
       "date": "2026-12-02",
+      "id": "U1-UNITYSFX",
+      "name": "SeedSFX Procedural Audio (Unity)",
+      "category": "Developer Tools",
+      "reason": "12/22 (not on KEEP list) was running | 12/02 16:15 launched"
+    },
+    {
+      "date": "2026-12-02",
       "id": "T1-TGMOSSDIAL",
       "name": "Telegram Mini-App Game Prototype",
       "category": "Messaging Games",
       "reason": "Killed under portfolio scope reset (no game projects; focus strictly on utility tools and B2B/creator kits)."
+    },
+    {
+      "date": "2026-12-02",
+      "id": "SM1-ARRANGEME",
+      "name": "Easy Kalimba Tabs & Sheet Music",
+      "category": "Sheet Music / Reference",
+      "reason": "12/22 (not on KEEP list) was running (DOUBLE-DOWN 12/04: 19 live, carol Shorts ~3k views, 0 buy clicks -> fix Short-to-store path, 2 Shorts/day to 12/25)"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "SA1-STOCKAUDIO",
+      "name": "Procedural SFX & Stock Audio Pack",
+      "category": "Audio Assets",
+      "reason": "12/22 (not on KEEP list) was running | | 12/02: 63-WAV pack LIVE on itch + Ko-fi + Payhip (min $3, cross-links SeedSFX); no other open no-ID stock-audio site; Pond5 waits on email…"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "PB1-PROMPTBASE",
+      "name": "Structured Workflow Prompt Packs",
+      "category": "Prompt Marketplace",
+      "reason": "12/22 (not on KEEP list) was running | 12/02 run 15 launched , | 12/02 Gate-0 PASS: 80% share, Stripe Express($30 min)/Zoneless USDC(KYC); KR confirm after 1st submission; niches…"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "P1-PRINTFILES",
+      "name": "Parametric 3D-Printable Utility Models",
+      "category": "3D Print Files",
+      "reason": "12/22 (not on KEEP list) was running | evidence: blog.bambulab.com/rethinking-rewards-makerworld-boost-system, makerworld.com/en/exclusive-model-policy, cartmango.com/how-to-sell-…"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "K2-AGENTKIT",
+      "name": "AI Agent Company Kit ($29)",
+      "category": "Digital Kit",
+      "reason": "12/22 (not on KEEP list) was running | 12/02 launched"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "AFF1-PAYROLL",
+      "name": "Payroll SaaS Affiliate Layer",
+      "category": "B2B Affiliate",
+      "reason": "12/22 (not on KEEP list) was running | 12/02 16:15 launched | 12/02 FOCUS: layered on W3 traffic | 12/03: Patriot Software APPROVED on Impact ($150/sale, 30-day cookie, W-8 done);…"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "X8-BUILDINPUBLIC",
+      "name": "Build-in-Public Transparency Channel",
+      "category": "Media / Distribution",
+      "reason": "12/22 (not on KEEP list) was running | 12/01 Gate-0: channels narrowed to Gumroad kit + Substack, both with explicit AI-made disclosure; HN/dev.to/beehiiv/Buttondown banned for us…"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "X6-NOTION",
+      "name": "QuietStack Notion Templates",
+      "category": "Templates",
+      "reason": "12/22 (not on KEEP list) was waiting | 12/01 DoD PASS: 3/3 free templates in Notion review + 3/3 on Prototion; paid seller (Stripe, Korea OK) application in review (months). 0 ins…"
     },
     {
       "date": "2026-12-01",
@@ -641,10 +767,38 @@
     },
     {
       "date": "2026-12-01",
+      "id": "X3-LINESTICKER",
+      "name": "LINE Creator Sticker Pack",
+      "category": "Digital Stickers",
+      "reason": "12/22 (not on KEEP list) was running | 12/01 Gate-0: LINE OK with AI-use disclosure | 12/01 set ready (Persi, 24 stickers, zip ok); BLOCKED on team LINE login (team ); kill if not…"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "X2-STOCKPATTERN",
+      "name": "Generative Seamless Stock Patterns",
+      "category": "Stock Assets",
+      "reason": "12/22 (not on KEEP list) was waiting | 12/01 Gate-0: Adobe OK only with gen-AI label (fix the 50 in review now or withdraw+resubmit); Freepik AUP bans bot use -> no uploads | 12/0…"
+    },
+    {
+      "date": "2026-12-01",
       "id": "X1-PODHANGUL",
       "name": "Hangul Minimalist POD Designs",
       "category": "Print-on-Demand",
       "reason": "Major POD platforms (Redbubble, TeePublic) ban automated uploads; remaining channels had weak discovery."
+    },
+    {
+      "date": "2026-12-01",
+      "id": "WS1-SHEETSADDON",
+      "name": "QuietStack Google Sheets Add-on",
+      "category": "Workspace Add-on",
+      "reason": "12/22 (not on KEEP list) was waiting | 12/01 18:00 launched | accepted pb (Sonnet worker) | 12/01 Gate-0 GO: $0, no CASA, scope spreadsheets.currentonly only (container.ui/externa…"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "W3-WEBTOOL",
+      "name": "US Code TT Overtime & UK Holiday Pay Calculators",
+      "category": "Free Web Tools + Pro Kits",
+      "reason": "12/22 (not on KEEP list) was running | 12/01 research done: picks = (1) US qualified-overtime/W-2 code TT employer bulk $29, (2) UK irregular-hours holiday pay $19; build handoffs…"
     },
     {
       "date": "2026-12-01",
@@ -662,6 +816,20 @@
     },
     {
       "date": "2026-12-01",
+      "id": "K1-KAGGLE",
+      "name": "Kaggle Tabular / ML Competitions",
+      "category": "Data Science Prizes",
+      "reason": "12/22 (not on KEEP list) was waiting | 12/01 15:55 launched | 12/01 Gate-0 GO (conditional): NeurIPS 2026 Smart Buildings paper track ($10K over 12 places, EV ~$80, prize-only rev…"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "H2-RECYCLE",
+      "name": "Open-Eligibility AI Hackathons",
+      "category": "Hackathon",
+      "reason": "12/22 (not on KEEP list) was running | candidates: Open Agentic Web (Jan 11), Cloud9xJetBrains (Jan 12), PICO Space (Feb 1), Arbiter Hacks (Dec 21), HETIC AI Agents for Founders (…"
+    },
+    {
+      "date": "2026-12-01",
       "id": "H1-AWSMSP",
       "name": "AWS MSP AI Hackathon Entry",
       "category": "Hackathon",
@@ -669,10 +837,38 @@
     },
     {
       "date": "2026-12-01",
+      "id": "F1-FRAMER",
+      "name": "Lanternfield Framer Template",
+      "category": "Website Templates",
+      "reason": "12/22 (not on KEEP list) was running | 12/01 gate PASS: $0 account, 0% fee via Gumroad checkout, referral via Dub (KR bank/stablecoin OK), 50% x 12mo, $200 min payout, instant pub…"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "CP1-CRAFTCHART",
+      "name": "Hangul Cross-Stitch & Craft Chart Generator",
+      "category": "Creator Tool",
+      "reason": "12/22 (not on KEEP list) was running | 12/01 19:00 launched | 12/01 Gate-0: Payhip+Gumroad PASS (Payhip needs team PayPal Business), Ravelry/LoveCrafts/Ko-fi FAIL; neither store b…"
+    },
+    {
+      "date": "2026-12-01",
       "id": "C1-CANVA",
       "name": "Canva Creator Templates",
       "category": "Template Royalties",
       "reason": "Canva Contributor Agreement requires human authorship and bans AI-made content; rejected at legal/ToS gate."
+    },
+    {
+      "date": "2026-12-01",
+      "id": "BT1-BOOTHVRC",
+      "name": "BOOTH 3D & Creator Assets (JP)",
+      "category": "3D / Digital Assets",
+      "reason": "12/22 (not on KEEP list) was running | 12/01 18:00 launched | 12/01 Gate-0 GO: KR seller OK, payout PayPal only, fee 5.6%+45 JPY (free items 0), no AI ban found (shop-team-made-on…"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "ATL-SRR",
+      "name": "Sprint Risk Radar (Atlassian Marketplace)",
+      "category": "B2B Marketplace App",
+      "reason": "12/22 (not on KEEP list) was waiting | in review"
     }
   ]
 }
