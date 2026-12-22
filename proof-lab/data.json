@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "brand": "QuietStack Labs",
-  "generated_at": "2026-12-23T06:07:33+09:00",
-  "exported_at": "2026-12-23T06:07:59+09:00",
+  "generated_at": "2026-12-23T07:07:34+09:00",
+  "exported_at": "2026-12-23T07:07:59+09:00",
   "totals": {
     "revenue_usd": 0,
     "sales_count": 0,
     "revenue_note": "Verified stranger sales only. Own test purchases are excluded.",
     "revenue_checked_at": "2026-12-22T21:21:49+09:00",
-    "traffic_7d_visitors": 193,
-    "traffic_7d_pageviews": 245,
-    "traffic_24h_visitors": 17,
-    "traffic_24h_pageviews": 18,
+    "traffic_7d_visitors": 191,
+    "traffic_7d_pageviews": 243,
+    "traffic_24h_visitors": 13,
+    "traffic_24h_pageviews": 14,
     "traffic_note": "Raw 7-day Umami totals across QuietStack properties (includes crawler/search noise; buy-intent is bot-filtered).",
     "clean_buy_sessions_7d": 0,
     "live_sites_up": 39,
@@ -127,19 +127,6 @@
       "killed_date": "2026-12-01"
     },
     {
-      "id": "WS1-SHEETSADDON",
-      "name": "QuietStack Google Sheets Add-on",
-      "category": "Workspace Add-on",
-      "started": "2026-12-01",
-      "status": "killed",
-      "url": "https://quietstack-sheets.pages.dev/",
-      "traffic_7d": 3,
-      "revenue_usd": 0.0,
-      "summary": "Minimal-scope Google Sheets utility add-on submitted to Google Workspace Marketplace review.",
-      "kill_reason": "12/22 (not on KEEP list) was waiting | 12/01 18:00 launched | accepted pb (Sonnet worker) | 12/01 Gate-0 GO: $0, no CASA, scope spreadsheets.currentonly only (container.ui/externa…",
-      "killed_date": "2026-12-01"
-    },
-    {
       "id": "LC1-LUNARCAL",
       "name": "Korean Lunar Birthday Calendar",
       "category": "Free Web Tool + ICS",
@@ -151,6 +138,19 @@
       "summary": "Bilingual EN/KO KASI-verified Korean lunar birthday & jesa calendar feed for Google/Apple Calendar.",
       "kill_reason": "12/22 (not on KEEP list) was running | 12/03 LIVE lunar-birthday-calendar.pages.dev (KO /ko/), 11/11 tests vs 157 KASI rows, GCal subscription verified; revenue: Ko-fi tip live, G…",
       "killed_date": "2026-12-03"
+    },
+    {
+      "id": "WS1-SHEETSADDON",
+      "name": "QuietStack Google Sheets Add-on",
+      "category": "Workspace Add-on",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": "https://quietstack-sheets.pages.dev/",
+      "traffic_7d": 1,
+      "revenue_usd": 0.0,
+      "summary": "Minimal-scope Google Sheets utility add-on submitted to Google Workspace Marketplace review.",
+      "kill_reason": "12/22 (not on KEEP list) was waiting | 12/01 18:00 launched | accepted pb (Sonnet worker) | 12/01 Gate-0 GO: $0, no CASA, scope spreadsheets.currentonly only (container.ui/externa…",
+      "killed_date": "2026-12-01"
     },
     {
       "id": "AFF1-PAYROLL",
