@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "brand": "QuietStack Labs",
-  "generated_at": "2026-12-22T18:08:16+09:00",
-  "exported_at": "2026-12-22T18:09:46+09:00",
+  "generated_at": "2026-12-22T19:08:22+09:00",
+  "exported_at": "2026-12-22T19:12:29+09:00",
   "totals": {
     "revenue_usd": 0,
     "sales_count": 0,
@@ -10,8 +10,8 @@
     "revenue_checked_at": "2026-12-22T14:20:00+09:00",
     "traffic_7d_visitors": 195,
     "traffic_7d_pageviews": 247,
-    "traffic_24h_visitors": 50,
-    "traffic_24h_pageviews": 50,
+    "traffic_24h_visitors": 49,
+    "traffic_24h_pageviews": 49,
     "traffic_note": "Raw 7-day Umami totals across QuietStack properties (includes crawler/search noise; buy-intent is bot-filtered).",
     "clean_buy_sessions_7d": 0,
     "live_sites_up": 39,
