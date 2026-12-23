@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "brand": "QuietStack Labs",
-  "generated_at": "2026-12-23T16:07:39+09:00",
-  "exported_at": "2026-12-23T16:08:19+09:00",
+  "generated_at": "2026-12-23T17:07:43+09:00",
+  "exported_at": "2026-12-23T17:09:26+09:00",
   "totals": {
     "revenue_usd": 0,
     "sales_count": 0,
     "revenue_note": "Verified stranger sales only. Own test purchases are excluded.",
     "revenue_checked_at": "2026-12-23T14:19:28+09:00",
-    "traffic_7d_visitors": 191,
-    "traffic_7d_pageviews": 245,
-    "traffic_24h_visitors": 15,
-    "traffic_24h_pageviews": 20,
+    "traffic_7d_visitors": 193,
+    "traffic_7d_pageviews": 246,
+    "traffic_24h_visitors": 18,
+    "traffic_24h_pageviews": 23,
     "traffic_note": "Raw 7-day Umami totals across QuietStack properties (includes crawler/search noise; buy-intent is bot-filtered).",
     "clean_buy_sessions_7d": 0,
     "live_sites_up": 39,
@@ -49,6 +49,19 @@
       "killed_date": null
     },
     {
+      "id": "N1-PROOFLAB",
+      "name": "QuietStack Proof Lab (This Dashboard)",
+      "category": "Build-in-Public Hub",
+      "started": "2026-12-03",
+      "status": "killed",
+      "url": "https://quietstack-labs.github.io/proof-lab/",
+      "traffic_7d": 22,
+      "revenue_usd": 0.0,
+      "summary": "Auto-refreshed public ledger of QuietStack Labs traffic, $0-to-first-sale revenue, live experiments, and kill log.",
+      "kill_reason": "12/22 (not on KEEP list) was running | merges X8/K2",
+      "killed_date": "2026-12-03"
+    },
+    {
       "id": "W3-WEBTOOL",
       "name": "US Code TT Overtime & UK Holiday Pay Calculators",
       "category": "Free Web Tools + Pro Kits",
@@ -60,19 +73,6 @@
       "summary": "Free browser calculators for 2026 W-2 Box 12 Code TT qualified overtime and UK irregular-hours holiday pay, paired with bulk CSV audit kits.",
       "kill_reason": "12/22 (not on KEEP list) was running | 12/01 research done: picks = (1) US qualified-overtime/W-2 code TT employer bulk $29, (2) UK irregular-hours holiday pay $19; build handoffs…",
       "killed_date": "2026-12-01"
-    },
-    {
-      "id": "N1-PROOFLAB",
-      "name": "QuietStack Proof Lab (This Dashboard)",
-      "category": "Build-in-Public Hub",
-      "started": "2026-12-03",
-      "status": "killed",
-      "url": "https://quietstack-labs.github.io/proof-lab/",
-      "traffic_7d": 20,
-      "revenue_usd": 0.0,
-      "summary": "Auto-refreshed public ledger of QuietStack Labs traffic, $0-to-first-sale revenue, live experiments, and kill log.",
-      "kill_reason": "12/22 (not on KEEP list) was running | merges X8/K2",
-      "killed_date": "2026-12-03"
     },
     {
       "id": "SM1-ARRANGEME",
