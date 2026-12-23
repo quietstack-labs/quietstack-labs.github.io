@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "brand": "QuietStack Labs",
-  "generated_at": "2026-12-23T22:07:42+09:00",
-  "exported_at": "2026-12-23T22:08:08+09:00",
+  "generated_at": "2026-12-23T23:07:42+09:00",
+  "exported_at": "2026-12-23T23:08:10+09:00",
   "totals": {
     "revenue_usd": 0,
     "sales_count": 0,
     "revenue_note": "Verified stranger sales only. Own test purchases are excluded.",
     "revenue_checked_at": "2026-12-23T21:20:00+09:00",
-    "traffic_7d_visitors": 191,
-    "traffic_7d_pageviews": 247,
-    "traffic_24h_visitors": 16,
-    "traffic_24h_pageviews": 24,
+    "traffic_7d_visitors": 192,
+    "traffic_7d_pageviews": 248,
+    "traffic_24h_visitors": 17,
+    "traffic_24h_pageviews": 25,
     "traffic_note": "Raw 7-day Umami totals across QuietStack properties (includes crawler/search noise; buy-intent is bot-filtered).",
     "clean_buy_sessions_7d": 0,
     "live_sites_up": 39,
@@ -140,6 +140,19 @@
       "killed_date": "2026-12-03"
     },
     {
+      "id": "E1-PORTGAP",
+      "name": "QuietScript (Local Meet Transcripts)",
+      "category": "Browser Extension",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": "https://quietscript.pages.dev/",
+      "traffic_7d": 1,
+      "revenue_usd": 0.0,
+      "summary": "Local-only Google Meet caption-to-transcript browser extension (free TXT export, $12 one-time Pro).",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 22:05 launched | 12/01 Gate-0 GO (narrow): QuietScript = local-only Google Meet caption->transcript, free TXT, Pro $12 one-time Gumroa…",
+      "killed_date": "2027-01-15"
+    },
+    {
       "id": "AFF1-PAYROLL",
       "name": "Payroll SaaS Affiliate Layer",
       "category": "B2B Affiliate",
@@ -177,19 +190,6 @@
       "summary": "Checked Canva Contributor Agreement before submitting templates.",
       "kill_reason": "Canva Contributor Agreement requires human authorship and bans AI-made content; rejected at legal/ToS gate.",
       "killed_date": "2026-12-01"
-    },
-    {
-      "id": "E1-PORTGAP",
-      "name": "QuietScript (Local Meet Transcripts)",
-      "category": "Browser Extension",
-      "started": "2026-12-01",
-      "status": "killed",
-      "url": "https://quietscript.pages.dev/",
-      "traffic_7d": 0,
-      "revenue_usd": 0.0,
-      "summary": "Local-only Google Meet caption-to-transcript browser extension (free TXT export, $12 one-time Pro).",
-      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 22:05 launched | 12/01 Gate-0 GO (narrow): QuietScript = local-only Google Meet caption->transcript, free TXT, Pro $12 one-time Gumroa…",
-      "killed_date": "2027-01-15"
     },
     {
       "id": "ENT1-SEASONTIX",
