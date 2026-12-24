@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "brand": "QuietStack Labs",
-  "generated_at": "2026-12-24T15:08:07+09:00",
-  "exported_at": "2026-12-24T15:08:48+09:00",
+  "generated_at": "2026-12-24T16:08:13+09:00",
+  "exported_at": "2026-12-24T16:09:10+09:00",
   "totals": {
     "revenue_usd": 0,
     "sales_count": 0,
     "revenue_note": "Verified stranger sales only. Own test purchases are excluded.",
     "revenue_checked_at": "2026-12-24T14:30:00+09:00",
-    "traffic_7d_visitors": 202,
-    "traffic_7d_pageviews": 258,
-    "traffic_24h_visitors": 25,
-    "traffic_24h_pageviews": 29,
+    "traffic_7d_visitors": 199,
+    "traffic_7d_pageviews": 255,
+    "traffic_24h_visitors": 24,
+    "traffic_24h_pageviews": 28,
     "traffic_note": "Raw 7-day Umami totals across QuietStack properties (includes crawler/search noise; buy-intent is bot-filtered).",
     "clean_buy_sessions_7d": 0,
     "live_sites_up": 39,
@@ -55,7 +55,7 @@
       "started": "2026-12-03",
       "status": "killed",
       "url": "https://quietstack-labs.github.io/proof-lab/",
-      "traffic_7d": 23,
+      "traffic_7d": 22,
       "revenue_usd": 0.0,
       "summary": "Auto-refreshed public ledger of QuietStack Labs traffic, $0-to-first-sale revenue, live experiments, and kill log.",
       "kill_reason": "12/22 (not on KEEP list) was running | merges X8/K2",
@@ -75,19 +75,6 @@
       "killed_date": "2026-12-01"
     },
     {
-      "id": "SM1-ARRANGEME",
-      "name": "Easy Kalimba Tabs & Sheet Music",
-      "category": "Sheet Music / Reference",
-      "started": "2026-12-02",
-      "status": "killed",
-      "url": "https://easy-kalimba-songs.pages.dev/",
-      "traffic_7d": 11,
-      "revenue_usd": 0.0,
-      "summary": "Public-domain kalimba tab library paired with printable sheet music distribution.",
-      "kill_reason": "12/22 (not on KEEP list) was running (DOUBLE-DOWN 12/04: 19 live, carol Shorts ~3k views, 0 buy clicks -> fix Short-to-store path, 2 Shorts/day to 12/25)",
-      "killed_date": "2026-12-02"
-    },
-    {
       "id": "CF1-COTTAGELABEL",
       "name": "US Cottage Food Label Maker",
       "category": "Free Web Tool",
@@ -99,6 +86,19 @@
       "summary": "Printable Avery-ready cottage food labels with each US state's required legal wording and official statute links.",
       "kill_reason": "299 | killed 12/22 (not on KEEP list) was running",
       "killed_date": "2026-12-03"
+    },
+    {
+      "id": "SM1-ARRANGEME",
+      "name": "Easy Kalimba Tabs & Sheet Music",
+      "category": "Sheet Music / Reference",
+      "started": "2026-12-02",
+      "status": "killed",
+      "url": "https://easy-kalimba-songs.pages.dev/",
+      "traffic_7d": 9,
+      "revenue_usd": 0.0,
+      "summary": "Public-domain kalimba tab library paired with printable sheet music distribution.",
+      "kill_reason": "12/22 (not on KEEP list) was running (DOUBLE-DOWN 12/04: 19 live, carol Shorts ~3k views, 0 buy clicks -> fix Short-to-store path, 2 Shorts/day to 12/25)",
+      "killed_date": "2026-12-02"
     },
     {
       "id": "CP1-CRAFTCHART",
