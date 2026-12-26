@@ -97,16 +97,51 @@
     } catch (e) { return null; }
   }
 
-  var loaded = false;
+  var loaded = false, recorderSrc; // the recorder's address as the browser writes it in a stack
   // Set on withdrawal (this tab or another); nothing more is uploaded until the page is reloaded.
   var withdrawn = false;
-  // Only a reload stops a running recorder (memory buffer and listeners included). The browser asks first on
-  // a page the visitor has interacted with, so typed work is not lost silently; uploads stay blocked either way.
+  // Stops the running recorder in place, in case the reload is cancelled. Umami has no stop call, so this uses
+  // two things it does itself: it sends only while the tracker hands out a session, and it removes its own page
+  // observers on the first event after its maximum duration. An unknown recorder version is still upload-blocked.
+  var halted = false;
+  function halt() {
+    if (halted) return;
+    halted = true;
+    var now = Date.now, probe;
+    // Only the recorder sees the later clock; the page's own code keeps the real one.
+    function late() {
+      var time = now.call(Date);
+      return String(new Error().stack).indexOf(recorderSrc) > -1 ? time + 1e12 : time;
+    }
+    function restore() { try { if (Date.now === late) Date.now = now; probe.remove(); } catch (e) {} }
+    // Also covers a recorder still waiting to start: it never gets a session.
+    function none() { return {}; }
+    function mute(u) { try { if (u) u.getSession = none; } catch (e) {} }
+    try {
+      if (window.umami) mute(window.umami);
+      else Object.defineProperty(window, 'umami', { // tracker not there yet: mute it when it arrives
+        configurable: true,
+        get: function () {},
+        set: function (u) { mute(u); Object.defineProperty(window, 'umami', { configurable: true, enumerable: true, writable: true, value: u }); }
+      });
+    } catch (e) {}
+    try {
+      probe = document.createElement('span');
+      probe.hidden = true;
+      Date.now = late;
+      // The recorder's mutation observer runs as a microtask queued by this append, ahead of the one below.
+      document.documentElement.appendChild(probe);
+      Promise.resolve().then(restore);
+    } catch (e) { restore(); }
+  }
+  // The reload also removes the click and scroll listeners. The browser asks first on a page the visitor
+  // has interacted with, so typed work is not lost silently.
   var stopping = false;
   function stop() {
     withdrawn = true;
     if (!loaded || stopping) return;
     stopping = true;
+    halt();
     window.addEventListener('beforeunload', function (e) { e.preventDefault(); e.returnValue = ''; }, { once: true });
     location.reload();
   }
@@ -143,6 +178,7 @@
     var s = document.createElement('script');
     s.defer = true;
     s.src = host + '/recorder.js';
+    recorderSrc = s.src;
     s.setAttribute('data-website-id', id);
     s.setAttribute('data-host-url', host);
     document.head.appendChild(s);
@@ -185,6 +221,7 @@
     var was = store.get(KEY);
     if (v !== 'yes' && loaded) withdrawn = true; // before storage, which may fail
     store.set(KEY, v);
+    if (withdrawn) halt();
     box.remove(); box = null;
     if (v === 'yes') record();
     // Reload stops a running recorder. Not if the choice could not be saved: "yes" would start it again.
