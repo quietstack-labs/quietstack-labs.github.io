@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "brand": "QuietStack Labs",
-  "generated_at": "2026-12-27T14:08:06+09:00",
-  "exported_at": "2026-12-27T14:09:07+09:00",
+  "generated_at": "2026-12-27T15:08:07+09:00",
+  "exported_at": "2026-12-27T15:09:01+09:00",
   "totals": {
     "revenue_usd": 0,
     "sales_count": 0,
     "revenue_note": "Verified stranger sales only. Own test purchases are excluded.",
-    "revenue_checked_at": "2026-12-26T21:19:00+09:00",
-    "traffic_7d_visitors": 220,
-    "traffic_7d_pageviews": 259,
-    "traffic_24h_visitors": 24,
-    "traffic_24h_pageviews": 30,
+    "revenue_checked_at": "2026-12-27T14:19:00+09:00",
+    "traffic_7d_visitors": 221,
+    "traffic_7d_pageviews": 256,
+    "traffic_24h_visitors": 25,
+    "traffic_24h_pageviews": 31,
     "traffic_note": "Raw 7-day Umami totals across QuietStack properties (includes crawler/search noise; buy-intent is bot-filtered).",
-    "clean_buy_sessions_7d": 0,
+    "clean_buy_sessions_7d": 1,
     "live_sites_up": 39,
     "experiments_total": 43,
     "experiments_live": 2,
@@ -127,6 +127,19 @@
       "killed_date": "2026-11-30"
     },
     {
+      "id": "E1-PORTGAP",
+      "name": "QuietScript (Local Meet Transcripts)",
+      "category": "Browser Extension",
+      "started": "2026-12-01",
+      "status": "killed",
+      "url": "https://quietscript.pages.dev/",
+      "traffic_7d": 2,
+      "revenue_usd": 0.0,
+      "summary": "Local-only Google Meet caption-to-transcript browser extension (free TXT export, $12 one-time Pro).",
+      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 22:05 launched | 12/01 Gate-0 GO (narrow): QuietScript = local-only Google Meet caption->transcript, free TXT, Pro $12 one-time Gumroa…",
+      "killed_date": "2027-01-15"
+    },
+    {
       "id": "LC1-LUNARCAL",
       "name": "Korean Lunar Birthday Calendar",
       "category": "Free Web Tool + ICS",
@@ -138,19 +151,6 @@
       "summary": "Bilingual EN/KO KASI-verified Korean lunar birthday & jesa calendar feed for Google/Apple Calendar.",
       "kill_reason": "12/22 (not on KEEP list) was running | 12/03 LIVE lunar-birthday-calendar.pages.dev (KO /ko/), 11/11 tests vs 157 KASI rows, GCal subscription verified; revenue: Ko-fi tip live, G…",
       "killed_date": "2026-12-03"
-    },
-    {
-      "id": "E1-PORTGAP",
-      "name": "QuietScript (Local Meet Transcripts)",
-      "category": "Browser Extension",
-      "started": "2026-12-01",
-      "status": "killed",
-      "url": "https://quietscript.pages.dev/",
-      "traffic_7d": 1,
-      "revenue_usd": 0.0,
-      "summary": "Local-only Google Meet caption-to-transcript browser extension (free TXT export, $12 one-time Pro).",
-      "kill_reason": "12/22 (not on KEEP list) was running | 12/01 22:05 launched | 12/01 Gate-0 GO (narrow): QuietScript = local-only Google Meet caption->transcript, free TXT, Pro $12 one-time Gumroa…",
-      "killed_date": "2027-01-15"
     },
     {
       "id": "AFF1-PAYROLL",
