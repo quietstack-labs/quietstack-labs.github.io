@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "brand": "QuietStack Labs",
-  "generated_at": "2026-12-29T16:07:54+09:00",
-  "exported_at": "2026-12-29T16:08:22+09:00",
+  "generated_at": "2026-12-29T17:07:54+09:00",
+  "exported_at": "2026-12-29T17:08:20+09:00",
   "totals": {
     "revenue_usd": 0,
     "sales_count": 0,
@@ -15,9 +15,9 @@
     "traffic_note": "Raw 7-day Umami totals across QuietStack properties (includes crawler/search noise; buy-intent is bot-filtered).",
     "clean_buy_sessions_7d": 0,
     "live_sites_up": 40,
-    "experiments_total": 1,
+    "experiments_total": 2,
     "experiments_live": 1,
-    "experiments_waiting": 0,
+    "experiments_waiting": 1,
     "experiments_killed": 0,
     "experiments_won": 0
   },
@@ -32,6 +32,19 @@
       "traffic_7d": null,
       "revenue_usd": 0.0,
       "summary": "Deterministic procedural focus-timer videos paired with our ambient audio tracks.",
+      "kill_reason": null,
+      "killed_date": null
+    },
+    {
+      "id": "HS-PACK1-7D",
+      "name": "Hs Pack1 7D",
+      "category": "halfshade",
+      "started": "2026-12-22",
+      "status": "waiting",
+      "url": null,
+      "traffic_7d": null,
+      "revenue_usd": 0.0,
+      "summary": "Organic itch.io Pack 1 ($5+) gets stranger views/orders in 7d",
       "kill_reason": null,
       "killed_date": null
     }
